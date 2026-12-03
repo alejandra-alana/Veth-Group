@@ -7,7 +7,8 @@
       "mcp__monday_com__create_update",
       "mcp__monday_com__create_updates",
       "mcp__monday_com__change_item_column_values",
-      "mcp__monday_com__update_items"
+      "mcp__monday_com__update_items",
+      "Bash(git push:*)"
     ],
     "deny": [
       "mcp__Superhuman_Mail__send_draft",
