@@ -25,7 +25,7 @@ Thanks,
 Steve
 
 [Steve's full name, title]
-Life Care Plans
+Life Care Plan Professionals
 [Mailing address]
 
 P.S. If this isn't relevant, just let me know and I won't follow up.
