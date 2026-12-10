@@ -60,4 +60,6 @@ Before launching or loading any campaign, run these checks and report pass or fa
 8. Copy makes sense on every send date: no wrong-season or time-bound wording ("this week", holidays).
 9. Merge fields are clean: first names, and company names with no "Inc." or "LLC".
 
+10. Campaign name has no "DRAFT" (or other draft/test wording) in it. Rename it before you hit run, every time. Woodpecker only lets you rename a DRAFT or EDITED campaign (`PATCH /rest/v2/campaigns/{id}` with `name`), so do it before launching.
+
 Never launch or change copy without Alejandra's OK. Typo fixes are pre-approved.
