@@ -1,0 +1,414 @@
+email,first_name,last_name,company,title,status,linkedin_url,technology
+jkarakis@agoc.com,Joshua,Karakis,Armstrong Group,"Director, Data Science and AI",NON_RESPONSIVE,https://www.linkedin.com/in/joshua-karakis,Power BI
+dlevy@arrow.com,Dana,Levy Zaba,Arrow Components,"Alliances Director, Data Intelligence and Enterprise Software",NON_RESPONSIVE,https://www.linkedin.com/in/dana-levy-zaba,Power BI
+ugochi.jones@benchmarkanalytics.com,Ugochi,Jones,Benchmark Analytics,Vice President of Data Science,NON_RESPONSIVE,https://www.linkedin.com/in/ugochi-jones,Airflow
+brian.harvey@brightresearch.com,Brian,Harvey,Bright Research,Director of Data Management,NON_RESPONSIVE,https://www.linkedin.com/in/brian-harvey-5180a46,SAS
+skravchenko@burfordcapital.com,Stella,Kravchenko,Burford Capital,Head of Data Management,NON_RESPONSIVE,https://www.linkedin.com/in/skravchenko,Snowflake
+veronica.khuen@joincalibrate.com,Veronica,Khuen,Calibrate,Director of Data Science,NON_RESPONSIVE,https://www.linkedin.com/in/veronica-khuen-001,Looker
+pdiaz@blackhawks.com,Paulino,Diaz Mejia,Chicago Blackhawks,"Director, Analytics",NON_RESPONSIVE,https://www.linkedin.com/in/paulino-diaz,Snowflake
+charvatg@dnb.com,Gabriel,Charvat (he/him),Cotti Foods Corporation,"Vice President, Data Quality Insights",NON_RESPONSIVE,https://www.linkedin.com/in/gabriel-charvat-he-him-a539937,Power BI
+dflam@datalabusa.com,David,Flam,DataLab USA,"Chief Data Officer, The DataLab Companies",NON_RESPONSIVE,https://www.linkedin.com/in/david-flam-26b88541,Tableau
+adam.caccavale@empassion.com,Adam,Caccavale,Empassion Health,"Director, Data & Analytics",NON_RESPONSIVE,https://www.linkedin.com/in/adamcaccavale,BigQuery
+a.brockman@fhchc.org,Anthony,Brockman,Fair Haven Community Health Care,Data & Analytics Director,NON_RESPONSIVE,https://www.linkedin.com/in/anthony-brockman-ms-cphims-a386106,Tableau
+tom.bently@fuzehealth.com,Tom,B.,Fuze Health,Head of Data Privacy & AI Governance,NON_RESPONSIVE,https://www.linkedin.com/in/tbently,Snowflake
+tlaios@hsag.com,Tim,L.,"Health Services Advisory Group, Inc. (HSAG)",Chief Data Officer / Chief AI Officer and Executive Vice President,NON_RESPONSIVE,https://www.linkedin.com/in/timlaios,Databricks
+peeyush.shukla@heitman.com,Peeyush,Shukla,Heitman,"Head of Data, AI, and Technology",NON_RESPONSIVE,https://www.linkedin.com/in/peeyush-shukla-cfa-frm-072455,Power BI
+mark.morganstern@hover.to,Mark,Morganstern,Hover,Senior Director of Data Engineering,NON_RESPONSIVE,https://www.linkedin.com/in/mmorganstern,Snowflake
+ursula.r.cottone@huntington.com,Ursula,Cottone,Huntington Insurance,Chief Data Officer,NON_RESPONSIVE,https://www.linkedin.com/in/ursula-cottone-90a4a01,Tableau
+rgontarek@imagineteam.com,Rob,Gontarek,"ImagineSoftwareTM (Technology Partners, LLC)","Senior Vice President, Data Science",NON_RESPONSIVE,https://www.linkedin.com/in/rob-gontarek,Airflow
+mscruggs@intellivo.com,Matt,Scruggs,Intellivo,Director of Data Science,NON_RESPONSIVE,https://www.linkedin.com/in/learnaboutmattscruggs,dbt
+e.fine@berkeley.edu,Edward,Fine,International House at UC Berkeley,Faculty Director - Data Science Essentials,NON_RESPONSIVE,https://www.linkedin.com/in/edward-fine-239a28,Power BI
+ashish.shrivastava@kestrafinancial.com,Ashish,Shrivastava,Kestra Financial,"Head of Data, Analytics and AI",NON_RESPONSIVE,https://www.linkedin.com/in/ashshrivastava,Databricks
+rohanr@known.is,Rohan,Ramesh,Known,"Partner, VP Data Science",NON_RESPONSIVE,https://www.linkedin.com/in/rnramesh,Looker
+aimee.neary@lark.com,Aimee,Lougeé Neary,Lark Health,"Director, Data Science, Analytics and AI",NON_RESPONSIVE,https://www.linkedin.com/in/aimee-lougee,Snowflake
+docetova@liaisonedu.com,Dilyana,Ocetova,Liaison,"Senior Director, Data Engineering and Analytics",NON_RESPONSIVE,https://www.linkedin.com/in/dilyana-ocetova,RabbitMQ
+kyle.juno@mp-systemsinc.com,Kyle,Juno,MP Systems Inc.,Director of Data Analytics and Business Intelligence,NON_RESPONSIVE,https://www.linkedin.com/in/kyle-juno-890b3240,Power Query
+vmakan@mhainc.com,Vivek,Makan,"Managed Health Care Associates, Inc.","Senior Director, Head of Data Analytics & Engineering",NON_RESPONSIVE,https://www.linkedin.com/in/vivekmakan,Tableau
+rlevy@ncsu.edu,Rachel,Levy,NC State Wilson College of Textiles,"Executive Director, Data Science and AI Academy and leader of NC State AI Advisory Group",NON_RESPONSIVE,https://www.linkedin.com/in/rachellevy3,Power BI
+raj.ghanagam@us.panasonic.com,Raj,Ghanagam,Panasonic Connect North America,Director Data Architecture & Engineering,NON_RESPONSIVE,https://www.linkedin.com/in/raj-rajini-ghanagam-16763014,Azure Data Factory
+tim@pivotbio.com,Tim,Learmonth,Pivot Bio,Associate Director of Data Science,NON_RESPONSIVE,https://www.linkedin.com/in/tim-learmonth-b4aba514,Tableau
+helhassani@plume.com,Hicham,E.,Plume,Vice President Data Science,NON_RESPONSIVE,https://www.linkedin.com/in/hichamelhassani,Spark
+jongmin.lee@hanwha.com,JongMin,L.,"Qcells Georgia, Inc.",Director Data Science,NON_RESPONSIVE,https://www.linkedin.com/in/jongmin-lim,Spark
+cbjorgolfsson@regionalmanagement.com,Christopher,Bjorgolfsson,Regional Finance,Vice President of Data Science,NON_RESPONSIVE,https://www.linkedin.com/in/cbjorgol,Kafka
+aspratt@rscs.com,Allison,Spratt,"Restaurant Supply Chain Solutions, LLC - A Yum! Brands Co-op","Director, Analytics & Reporting",NON_RESPONSIVE,https://www.linkedin.com/in/allison-spratt-08146b159,Power BI
+pat@superblue.com,Pat,Elifritz,SUPERBLUE,Director of Analytics,NON_RESPONSIVE,https://www.linkedin.com/in/patelifritz,Looker Studio
+santiago.hernandez@adp.com,Santiago,Hernandez,Samsung SDI America Inc.,Chief Data Officer,NON_RESPONSIVE,https://www.linkedin.com/in/santihernandez,QuestDB
+mloing@seatedapp.io,Mathieu,Loing,Seated,"Associate Director, Analytics & Strategy",NON_RESPONSIVE,https://www.linkedin.com/in/mathieu-loing,Temporal
+keith@sovrn.com,Keith,Fagan,Sovrn,VP Data,NON_RESPONSIVE,https://www.linkedin.com/in/keith-fagan-69947a,Snowflake
+michael@trmlabs.com,Michael,Andrews,TRM Labs,Director of Data Engineering,NON_RESPONSIVE,https://www.linkedin.com/in/~michael-andrews,BigQuery
+stephanie.mazzamaro@thearenagroup.net,Stephanie,Mazzamaro,The Arena Group,"VP, Data Strategy & Ops",NON_RESPONSIVE,https://www.linkedin.com/in/smazzamaro,BigQuery
+steve.king@therakos.com,Stephen,King,Therakos Healthcare Limited,Sr. Director Business Intelligence and Insightful Analytics,NON_RESPONSIVE,https://www.linkedin.com/in/stephen-king-1212691,Power BI
+ndavis@tmhcc.com,Nikki,Davis,Tokio Marine HCC – A&H Group,"SVP, Chief Data Officer for TMHCC",NON_RESPONSIVE,https://www.linkedin.com/in/nikki-madsen-davis-b841ab2,Power BI
+tfrazer@trustandwill.com,Tim,Frazer 🪂,Trust & Will,Director of Data Engineering & Analytics,NON_RESPONSIVE,https://www.linkedin.com/in/iamtimfrazer,Snowflake
+ravneet.chadha@utah.edu,Ravneet,Chadha,University of Utah Health Research,Chief Data Officer & Vice Provost for Enterprise Planning,NON_RESPONSIVE,https://www.linkedin.com/in/ravneet-chadha-a66a7312,Tableau
+jerecki.garner@unlockhealth.com,Jerecki,Garner,Unlock Health,"Vice President, Data Platform",NON_RESPONSIVE,https://www.linkedin.com/in/jerecki-garner-2879166,BigQuery
+jhennessy@upwardhealth.com,Joanna,Hennessy,Upward Health,Director of Data,NON_RESPONSIVE,https://www.linkedin.com/in/joanna-poston,Power Query
+rpentapati@coactionspecialty.com,Rajesh,Pentapati,Coaction Global,VP of Data Architecture and Engineering,NON_RESPONSIVE,https://www.linkedin.com/in/rajesh-pentapati-230a9a18,Redshift
+pchakraborty@deltadentalnj.com,Paramita,Chakraborty,Delta Dental of New Jersey and Connecticut,"Director, Business Intelligence & Analytics",NON_RESPONSIVE,https://www.linkedin.com/in/paramita-chakraborty-pmp-a937a38,BigQuery
+mijaeldamian@kafene.com,Mijael,Damian,Kafene,Director of Analytics,NON_RESPONSIVE,https://www.linkedin.com/in/mijael-d,Snowflake
+sarah.allen@measurabl.com,Sarah,Allen,Measurabl,"Director, Data Advisory",NON_RESPONSIVE,https://www.linkedin.com/in/sarah-allen-neidhardt-a2358111,Metabase
+cranos_williams@ncsu.edu,Cranos,Williams,NC State Wilson College of Textiles,"Platform Director, Data Driven Plant Sciences Platform, NC Plant Sciences Initiative",NON_RESPONSIVE,https://www.linkedin.com/in/cranos-williams-98aa2721a,Power BI
+fburic@smartlightanalytics.com,Farah,Buric,SmartLight Analytics,"Sr Director, Data Science",NON_RESPONSIVE,https://www.linkedin.com/in/farah-zaheer-buric-phd-505b9024,Snowflake
+hank.yates@thearenagroup.net,Hank,Yates,The Arena Group,Head of Data Science,NON_RESPONSIVE,https://www.linkedin.com/in/hankyates,BigQuery
+paul.smith@chiamass.gov,Paul,Smith,The Center for Health Information and Analysis,Director of Data Intake and Compliance,NON_RESPONSIVE,https://www.linkedin.com/in/paul-smith-449aa410,Tableau
+tkillalea@tmhcc.com,Tim,Killalea,Tokio Marine HCC – A&H Group,"Director, Data Strategy and Analytics",NON_RESPONSIVE,https://www.linkedin.com/in/tim-killalea,Power BI
+rnorelli@tyra.bio,Regina,Norelli,Tyra Biosciences,"Executive Director, Data Management Operations",NON_RESPONSIVE,https://www.linkedin.com/in/reginanorelli,SAS
+vikrant.deshmukh@hsc.utah.edu,Vikrant,Deshmukh,University of Utah Health Research,"Senior Director, Data Science and Analytics",NON_RESPONSIVE,https://www.linkedin.com/in/vikdeshmukh,Tableau
+miranda.hickman@unlockhealthnow.com,Miranda,H.,Unlock Health,"Vice President, Analytics",NON_RESPONSIVE,https://www.linkedin.com/in/mirandaatbpd,BigQuery
+jparadiso@1800flowers.com,John,Paradiso,1-800-Flowers.com,"Vice President, It, Business Intelligence and Data Management",NON_RESPONSIVE,https://linkedin.com/in/johnparadiso,Hightouch
+jonathan.gaikwad@360training.com,Jonathan,Gaikwad,360training,Director of Technical Operations & Data Engineering,NON_RESPONSIVE,https://linkedin.com/in/jgaikwad,Tableau
+george.smit@aarista.com,George,Smit,Aarista Technologies,Director of Rcm & Analytics,NON_RESPONSIVE,https://linkedin.com/in/george-smit-2019,Databricks
+jp@abnamroclearing.com,Jewly,P.,ABN AMRO Clearing USA LLC,"Avp, Global Data Product Owner",NON_RESPONSIVE,https://linkedin.com/in/jewly-p-b54bb5177,Tableau
+mattmiller@acsouth.com,Matt,Miller,ACS,Director of Business Systems & Analytics,NON_RESPONSIVE,https://linkedin.com/in/matt-miller-5ab845201,Power BI
+bfreund@aecon.com,Bernard,Freund,Aecon U.S.,"Chief Data Governance Architect, Ibm Enterprise Data",NON_RESPONSIVE,https://linkedin.com/in/bernardfreund,Power BI
+joanna.ecke@affirmedrx.com,Joanna,Ecke,"AffirmedRx, a Public Benefit Corporation",Director Data Management,NON_RESPONSIVE,https://linkedin.com/in/joanna-ecke,Power BI
+scott.stacy@agencybloc.com,Scott,Stacy MSIE,AgencyBloc,"Vice President, Data and Business Operations",NON_RESPONSIVE,https://www.linkedin.com/in/scott-stacy-2b9b169b,Snowflake
+svetlana@agiloft.com,Svetlana,Vasilyeva,Agiloft,"Director of Data Science, Ai and Qa",NON_RESPONSIVE,https://linkedin.com/in/svetlana-vasilyeva-5aa5949,Snowflake
+wbutler@aip.org,Waylon,Butler,AIP Publishing,"Director, Data and Analytics",NON_RESPONSIVE,https://linkedin.com/in/waylonbutler,Power BI
+sgustas@alamedaalliance.org,Samuel,Gustas,Alameda Alliance for Health,"Director, Data Exchange and Interoperability",NON_RESPONSIVE,https://linkedin.com/in/samuel-gustas-8b855783,Snowflake
+oramirez@alpekpolyester.com,Oliverio,Ramirez Rodriguez,Alpek Polyester USA,Global Data & Analytics Director,NON_RESPONSIVE,https://linkedin.com/in/oliverio-ramirez-rodriguez-48999112,Power BI
+dae@alt.xyz,Dae,Kang,Alt,Head of Data & Ai,NON_RESPONSIVE,https://linkedin.com/in/daeykang,Snowflake
+michael@alternativepayments.io,Michael,Powell,Alternative Payments,Head of Data and Applied AI,NON_RESPONSIVE,https://linkedin.com/in/mpowell01,RabbitMQ
+chickoo.chawda@altruist.com,Chickoo,Chawda,Altruist,Lead / Chief Data Architect (Consultant),NON_RESPONSIVE,https://linkedin.com/in/chickoochawda,Snowflake
+cpolites@american-life.com,Chris,Polites,American Life,Associate Director of Business Analytics,NON_RESPONSIVE,https://linkedin.com/in/chris-polites-mba-b0374840,Databricks
+a.friedson@asahq.org,Andrew,Friedson,American Society of Anesthesiologists®,Director of Analytics and Research Services,NON_RESPONSIVE,https://linkedin.com/in/andrew-friedson-4239139,Spark
+raoprasad@amazon.com,Prasad,Rao,Annapurna Labs,Director of Simulation and Data Science,NON_RESPONSIVE,https://linkedin.com/in/prasad-rao-92540452,Athena
+max.bernstein@apartmentiq.io,Max,Bernstein,ApartmentIQ,VP of Data,NON_RESPONSIVE,https://linkedin.com/in/maxbernstein,Redshift
+jfelder@arbfile.org,Jennifer,F.,"Arbitration Forums, Inc.",Director of Marketing and Member Insights,NON_RESPONSIVE,https://linkedin.com/in/jennifer-f-a2160190,Snowflake
+greg.schiestl@arcoro.com,Greg,Schiestl,Arcoro,Director Customer Data and Application Management,NON_RESPONSIVE,https://linkedin.com/in/gregschiestl,BigQuery
+abernier@audaxgroup.com,Amy,Happ,Audax Group,Director Business Intelligence,NON_RESPONSIVE,https://linkedin.com/in/amybernier,Power BI
+cfairall@autoapprove.com,Chris,Fairall,Auto Approve,Director of Analytics,NON_RESPONSIVE,https://linkedin.com/in/chris-fairall-067314372,Power BI
+aardel@avathon.com,Alex,Ardel,Avathon,VP of Data Science,NON_RESPONSIVE,https://www.linkedin.com/in/alex-ardel-74465b5,Kafka
+aziz.vahora@bstock.com,Aziz,V.,B-Stock,Head of Data,NON_RESPONSIVE,https://linkedin.com/in/azizvahora,Snowflake
+kjohnson@bcsf.com,Kyle,Johnson,BCS Financial Corporation,Director Data Engineering,NON_RESPONSIVE,https://linkedin.com/in/kyle-johnson-43175413a,Power BI
+lhubbard@beyond.com,Leigha,Hubbard,"Bed Bath & Beyond, Inc.","VP, Data",NON_RESPONSIVE,https://linkedin.com/in/leighahubbard,SAS
+drussell@berkleymms.com,Dan,Russell,Berkley Medical Management Solutions (a Berkley Company),Director Data Technologies,NON_RESPONSIVE,https://linkedin.com/in/dan-russell-096132281,Kafka
+nfornicola@beusaenergy.com,Nick,Fornicola,Beusa Energy,Director of Data Technology,NON_RESPONSIVE,https://linkedin.com/in/nickfornicola,Snowflake
+cameron.gieda@bot.auto,Cameron,Gieda,Bot Auto,Director of Data Brokerage,NON_RESPONSIVE,https://www.linkedin.com/in/cameron-gieda-57b0bb1,Airflow
+krystal.mattich@braincorp.com,Krystal,Mattich,Brain Corp,"Senior Director, Data & Business Systems",NON_RESPONSIVE,https://linkedin.com/in/lewiskrystal,BigQuery
+rhudson@bridgespecialty.com,Rachael,Hudson,Bridge Specialty Group,Svp; Head of Data Strategy & Business Intelligence,NON_RESPONSIVE,https://linkedin.com/in/rachael-hudson-4628aa36,Databricks
+bryan.smith@bumblebee.com,Bryan,Smith,Bumble Bee Foods,Director - Business Solutions & Data Analytics,NON_RESPONSIVE,https://linkedin.com/in/bryan-smith-460a433,Cognos
+mnuhn@buxtonco.com,Michael,Nuhn,Buxton,Director of Data Integration,NON_RESPONSIVE,https://linkedin.com/in/michael-nuhn-04088b36,Looker Studio
+vmelo@calcoastcu.org,Victor,Melo,Cal Coast Credit Union,Director of Development and Data Analytics,NON_RESPONSIVE,https://linkedin.com/in/victor-melo-a5a65641,Snowflake
+adrapcho@cameronscoffee.com,Ann,Drapcho,Cameron's Coffee,"Director of Marketing - Innovation, Insights & Brands",NON_RESPONSIVE,https://linkedin.com/in/annkincaid,Power BI
+ljuretich@careismatic.com,Laramie,Juretich,Careismatic Brands,Director of Master Data Managment,NON_RESPONSIVE,https://linkedin.com/in/laramie-juretich-8b4b294b,BigQuery
+cayetano@cartodb.com,Cayetano,Vinuales,CARTO,Head Of Data Engineering - Ps,NON_RESPONSIVE,https://linkedin.com/in/cayetano-benavent-vinuales-8b8416a,BigQuery
+andrew.galea@catenamedia.com,Andrew,Galea,Catena Media,Director of Data & Analytics,NON_RESPONSIVE,https://linkedin.com/in/dru-galea,Looker
+aaronkowalski@cbemllc.com,Aaron,Kowalski,CBEM LLC,Director of IT & Business Analytics,NON_RESPONSIVE,https://linkedin.com/in/aaron-kowalski-ba77092a9,Tableau
+prince.nadar@centromotion.com,Prince,Nadar MBA,CentroMotion,"Director, Enterprise Applications & Data Analytics",NON_RESPONSIVE,https://linkedin.com/in/princenadar,Power BI
+mbonicelli@cerapedics.com,Michael,Bonicelli,Cerapedics Inc.,"Director of Finance, Commercial Strategy & Analytics",NON_RESPONSIVE,https://linkedin.com/in/michaelbonicelli,Power BI
+bwestling@chevronfcu.org,Brandon,Westling,Chevron Federal Credit Union,"Avp, Business Analytics Lead",NON_RESPONSIVE,https://linkedin.com/in/brandon-westling-943645187,Power BI
+cwu@chromalloy.com,Chun,Wu,Chromalloy Corporation,"Director, Data Science & Analytics",NON_RESPONSIVE,https://linkedin.com/in/chun-wu-aerospace,Power BI
+jeff_myers@clareps.com,Jeff,Myers,"Chuck Latham Associates, Inc.",Director of Business Intelligence / Account Management,NON_RESPONSIVE,https://linkedin.com/in/jeff-myers-2413954,Tableau
+peter.repetto@churchillam.com,Peter,Repetto,Churchill Asset Management,Head of Research and Investment Insights,NON_RESPONSIVE,https://linkedin.com/in/peter-repetto-baa1a21b0,Power BI
+whe@ferrovial.com,Wei,He,"Cintra, a Ferrovial company",Director of Traffic & Revenue Insights,NON_RESPONSIVE,https://linkedin.com/in/weihe1,Databricks
+henry@circadia.health,Henry,Mei,Circadia Health,"Vp Data, Ml",NON_RESPONSIVE,https://linkedin.com/in/henrymei,Snowflake
+daniel.green@clarionevents.com,Daniel,Green,Clarion Events Inc. - North America,Director of Data and Insights,NON_RESPONSIVE,https://linkedin.com/in/daniel-green-8065796,Looker Studio
+cfoster@cmmb.org,Chris,Foster,cmmb,"Senior Director, Strategy & Business Analytics",NON_RESPONSIVE,https://linkedin.com/in/chrismfoster,Power BI
+mabla@co811.org,Michael,Abla,Colorado 811,"Director, Data and Business Intelligence",NON_RESPONSIVE,https://linkedin.com/in/michael-abla,Power BI
+dave.crosby@compass.com,Dave,Crosby,Compass Real Estate - Peninsula,"Svp, Chief Data & Analytics Officer",NON_RESPONSIVE,https://linkedin.com/in/dhc,BigQuery
+bcohoat@conduitpower.co,Bob,C.,Conduit Power,Senior Director Technology & Bi,NON_RESPONSIVE,https://linkedin.com/in/bob-c-593a111a3,Power Query
+mlangston@connectivetx.org,Melissa,Langston,Connective,Director of Data and Product,NON_RESPONSIVE,https://linkedin.com/in/melissa-langston,Tableau
+jessica@trycreate.co,Jessica,Shah,Create Wellness,Head of Data,NON_RESPONSIVE,https://linkedin.com/in/jessica-gunther-shah-a3a192b3,dbt
+gcapreol@cronin-co.com,Gary,Capreol,Cronin,"Sr Vp Director, Media And Analytics",NON_RESPONSIVE,https://linkedin.com/in/garycapreol,Power BI
+amit.ojha@curology.com,Amit,Ojha,Curology,"Vice President, Engineering & Data",NON_RESPONSIVE,https://linkedin.com/in/aamitojha,Snowflake
+lisa.brockway@custom-goods.com,Lisa,Brockway,Custom Goods Logistics,"Director, Performance Analytics",NON_RESPONSIVE,https://linkedin.com/in/lisa-brockway-1454b213,Power BI
+yoonhwang@dashingdiva.com,Yoon,Hwang,Dashing Diva,Chief Data Officer & Chief Strategy Officer,NON_RESPONSIVE,https://linkedin.com/in/yoonhhwang,Tableau
+megan.white@daicompanies.com,Megan,White,Data Analysis Incorporated,Founder & Director of Data Analytics,NON_RESPONSIVE,https://linkedin.com/in/megan-white-8861b6354,Fabric
+tao.feng@derivaenergy.com,Tao,Feng,Deriva Energy,Director of Data Analytics,NON_RESPONSIVE,https://linkedin.com/in/tao-feng-8b243b1b,Power BI
+thomas.fischetti@directwinesinc.com,Thomas,Fischetti,"Direct Wines, Inc.",Director of Website Analytics and Optimization,NON_RESPONSIVE,https://linkedin.com/in/thomas-fischetti-56047593,Power BI
+nick.reshamwalla@dollarshaveclub.com,Nick,Reshamwalla,Dollar Shave Club,"Vp, Engineering, Product and Data",NON_RESPONSIVE,https://linkedin.com/in/nickreshamwalla,BigQuery
+pswaroop@dovercorp.com,Prem,Swaroop,Dover Food Retail,Chief Data and Ai Officer,NON_RESPONSIVE,https://linkedin.com/in/prem-swaroop,Power BI
+liam@dv01.co,Liam,Von Thien,dv01,Director of Engineering (Head of Data Engineering),NON_RESPONSIVE,https://linkedin.com/in/liamvt,BigQuery
+ggood@eastdaley.com,Gary,Good,East Daley Analytics,Chief Data and Technology Officer,NON_RESPONSIVE,https://linkedin.com/in/gary-good-data-analytics,Tableau
+dcoughlin@edible.com,Dan,Coughlin,Edible Brands,"VP, AI & Data",NON_RESPONSIVE,https://linkedin.com/in/coughlindaniel,Collibra
+vlewis@elicahealth.org,Victoria,Lewis,Elica Health Centers,Director of Business Intelligence,NON_RESPONSIVE,https://linkedin.com/in/victoria-pea-lewis-7b930717,Tableau
+klasota@embracepetinsurance.com,Kat,LaSota,Embrace Pet Insurance,Director of Data and Analytics,NON_RESPONSIVE,https://linkedin.com/in/katlasota,Databricks
+tom.graepel@empyreansolutions.com,Tom,Graepel,Empyrean Solutions,Interim Director - Data Engineering,NON_RESPONSIVE,https://linkedin.com/in/tomgraepel,Tableau
+ross.charbonne@emrgroup.com,Ross,Charbonné,EMR Group USA,Director Business Intelligence,NON_RESPONSIVE,https://www.linkedin.com/in/ross-charbonné,Power BI
+keith.lawson@maritz.com,Keith,L.,Engagement Solutions by Maritz,"Vice President Technology - Devops, Software Engineering, Data Engineering",NON_RESPONSIVE,https://linkedin.com/in/keithslawson,Oracle Analytics
+omesiats@exclusiveresorts.com,Olga,Mesiats,Exclusive Resorts,"Vice President, Finance and Data Strategy",NON_RESPONSIVE,https://linkedin.com/in/omesiats,Power BI
+mark.cogan@fhlbboston.com,Mark,Cogan,Federal Home Loan Bank of Boston,Vp Alm Mortgage Analytics And Earnings At Risk Management,NON_RESPONSIVE,https://linkedin.com/in/mark-cogan-583442202,Power BI
+arvind@fellowproducts.com,Arvind,Jeyakumar,Fellow,Staff Data & AI Engineer - Head of Data & AI Infrastructure,NON_RESPONSIVE,https://linkedin.com/in/arvindjeyakumar,BigQuery
+michalw@fetcherr.io,Michal,Wachterman,Fetcherr,"Vp, Data & Business Integration at Fetcherr Ltd",NON_RESPONSIVE,https://linkedin.com/in/michal-wachterman,Looker
+andy.chakraborty@fiscalnote.com,Andy,Chakraborty,FiscalNote,"Director, Financial Products & Data Science",NON_RESPONSIVE,https://linkedin.com/in/andychak,Snowflake
+chance.barton@fox.com,Chance,Barton,FOX Tech,Director Product Analytics,NON_RESPONSIVE,https://linkedin.com/in/chancebarton,Databricks
+laurahoover@fusable.com,Laura,Vollbrecht,Fusable,Data Platform Product Director,NON_RESPONSIVE,https://linkedin.com/in/laura-hoover,BigQuery
+brad.romney@gabbwireless.com,Brad,Romney,Gabb,Director of Operational Analytics and Systems,NON_RESPONSIVE,https://linkedin.com/in/brad-romney-b05a5725b,BigQuery
+namit.narain@gerberlife.com,Namit,Narain,Gerber Life Insurance Company,"Vice President Marketing Data, Decision Science, Customer Analytics, and Martech",NON_RESPONSIVE,https://linkedin.com/in/namitnarain,Snowflake
+sweiss@govexec.com,Scott,Weiss,GovExec,"Director, Data Analytics",NON_RESPONSIVE,https://linkedin.com/in/scott-weiss-4abbb81,Tableau
+yu.han@harborhealth.com,Yu,Han,Harbor Health,"Vice President, Data Science and Analytics",NON_RESPONSIVE,https://linkedin.com/in/yu-han-,Snowflake
+azanon@havigs.com,Aureo,Zanon,HAVI Belgium,"Director of Data Engineering, Operations, and Agentic AI",NON_RESPONSIVE,https://www.linkedin.com/in/aureozanon,Databricks
+dmarshall@wnyhealthelink.com,Denise,Marshall,HEALTHeLINK,Asst Vp Architecture & Analytics,NON_RESPONSIVE,https://linkedin.com/in/denise-marshall-59287113,Pentaho
+manik@healthhelp.com,Kamaraj,Mani,HealthHelp,"Corporate Vice President, It - Data, Dw & Bi Platforms, Systems & Ops at Healthhelp, A Wns Company",NON_RESPONSIVE,https://linkedin.com/in/kamaraj-mani-a9449b2,Tableau
+murthy.ravikanti@heliocampus.com,Murthy,Ravikanti,HelioCampus,"Vice President, Data Engineering",NON_RESPONSIVE,https://linkedin.com/in/murthy-ravikanti-91a4661,BigQuery
+jason.beyer@ralliant.com,Jason,Beyer,Hengstler-Dynapar,"Vp, Data + Ai",NON_RESPONSIVE,https://linkedin.com/in/jasoncbeyer,Power BI
+ananth@hilltopky.com,Ananth,S,Hilltop Supply and Hardwood,Executive Vice President - Business Operations and Analytics,NON_RESPONSIVE,https://linkedin.com/in/ananth-somepalli,Tableau
+michael.leunen@hometownsoccer.com,Michael,Leunen,Hometown Soccer Holdings,"Vice President, Strategy & BI",NON_RESPONSIVE,https://linkedin.com/in/michael-leunen,Looker
+mcastillo@hopemediagroup.com,Mike,Castillo,Hope Media Group,Director Data Science & Analytics,NON_RESPONSIVE,https://linkedin.com/in/mike-castillo-306498a6,Power BI
+lucas@hummingbird.co,Lucas,Chapin,Hummingbird,Head of Data,NON_RESPONSIVE,https://linkedin.com/in/lucaschapin,Snowflake
+alanantharaju@ifgcompanies.com,Anusha,Anantharaju,IFG Companies,"Vice President, Data Analytics",NON_RESPONSIVE,https://linkedin.com/in/anusha-anantharaju-429ab018,Azure SQL
+nima.karamooz@intus.care,Nima,Karamooz,IntusCare,Senior Director Data Product,NON_RESPONSIVE,https://www.linkedin.com/in/nima-karamooz,BigQuery
+andre.freire@itau.com,Andre,Freire,Itaú USA,Head of Financial Planning and Data Analytics - Svp,NON_RESPONSIVE,https://linkedin.com/in/andre-freire-82060015,Tableau
+anil.thapa@ivisa.com,Anil,Thapa,iVisa,Director of Data Engineering & Analytics,NON_RESPONSIVE,https://linkedin.com/in/anilthapadata,BigQuery
+nfillar@jackentertainment.com,Nick,F.,JACK Entertainment,Director of Enterprise Data Warehouse and Development,NON_RESPONSIVE,https://linkedin.com/in/nick-f-81680110b,BigQuery
+francois.debroissia@jellyfish.com,Francois,Broissia,Jellyfish,Senior Data & Analytics Director,NON_RESPONSIVE,https://linkedin.com/in/franois-de-broissia-00751556,BigQuery
+david.manchester@jewishfederations.org,David,Manchester,Jewish Federations of North America,"Director, Community Data & Research Development",NON_RESPONSIVE,https://linkedin.com/in/manchesterdavid,Fabric
+ajenkins@jbrec.com,Andrew,Jenkins,John Burns Research and Consulting,Chief Data and Analytics Officer,NON_RESPONSIVE,https://linkedin.com/in/andrewnjenkins,dbt
+eged@justfoodfordogs.com,Ege,Demirel,JustFoodForDogs,Vp of Procurement & Analytics,NON_RESPONSIVE,https://linkedin.com/in/egedemirel,Looker
+matthew@getkard.com,Matthew,Schiros,Kard,Director of Data & Platform,NON_RESPONSIVE,https://linkedin.com/in/schiros,Databricks
+smoore@ket.org,Stephanie,Moore,KET - Kentucky Educational Television,Director of Marketing & Analytics,NON_RESPONSIVE,https://linkedin.com/in/realsmoore,Looker Studio
+r.gregg@kinders.com,Renee,Gregg,Kinder's Premium Quality Seasonings & Sauces,Director Consumer Insights,NON_RESPONSIVE,https://linkedin.com/in/renee-gregg-584802,Tableau
+dan.czech@klasresearch.com,Dan,Czech,KLAS Research,Chief Insights Officer,NON_RESPONSIVE,https://linkedin.com/in/dan-czech,SQL Server
+cschreiber@lanterdeliverysystems.com,Carol,Schreiber,"Lanter Delivery Systems, LLC","Vice President, Business Analytics",NON_RESPONSIVE,https://linkedin.com/in/carol-schreiber-85b2ab44,Databricks
+otkrist.gupta@lendbuzz.com,Otkrist,Gupta,Lendbuzz,Vice President of Machine Learning,NON_RESPONSIVE,https://linkedin.com/in/otkrist-gupta-4a81636,Temporal
+veronica.vu@lindushealth.com,Veronica,Vu,Lindus,"VP, Data and Product Intelligence",NON_RESPONSIVE,https://linkedin.com/in/vuv,SAS
+gina@liquiddeath.com,Gina,Burnett,Liquid Death,Director Commercial Planning & Analytics,NON_RESPONSIVE,https://linkedin.com/in/gina-burnett-71958b21,Power BI
+alandrumnalos@usa.m3.com,Arvin,L.,M3 USA,Director of Data Analytics,NON_RESPONSIVE,https://www.linkedin.com/in/a-d-landrumnalos,Snowflake
+pnagahawatte@majesticsteel.com,Panduka,Nagahawatte,Majestic Steel USA,Vice President of Data Science,NON_RESPONSIVE,https://linkedin.com/in/panduka-nagahawatte-56066b3a2,Fabric
+msalvadore@nj.wish.org,Melissa,Salvadore,Make-A-Wish North Texas,Director of Data and Analytics,NON_RESPONSIVE,https://www.linkedin.com/in/melissa-salvadore,Power BI
+dan.hallstrom@manifold.group,Dan,Hallstrom,Manifold,Head of Artificial Intelligence and Machine Learning,NON_RESPONSIVE,https://linkedin.com/in/dan-hallstrom-791a227b,Snowflake
+george.seretis@masco.com,George,Seretis,Masco Support Services,Director of Analytics,NON_RESPONSIVE,https://linkedin.com/in/george-seretis-4213292b,Tableau
+jwaters@materialbank.com,Joshua,Waters,Material Bank®,"Director, Merchandising & Data Operations",NON_RESPONSIVE,https://linkedin.com/in/joshuawaters,BigQuery
+dgulnar@mavi.com,Destan,Gulnar,Mavi North America,Data and Technology Director,NON_RESPONSIVE,https://linkedin.com/in/destan-gulnar,Looker Studio
+ecorral@mdstaff.com,Efren,Corral,MD-Staff - Applied Statistics & Management Inc.,"Vice President, Data Management",NON_RESPONSIVE,https://linkedin.com/in/efren-corral-0027a7199,SQL Server
+joshhampshire@meyocks.com,Josh,Hampshire,Meyocks,Director of Data Analytics & Market Research,NON_RESPONSIVE,https://linkedin.com/in/joshhampshire,Snowflake
+melody.craff@milliman.com,Melody,Craff,Milliman MedInsight,"Principal & Vice President, Strategic Analytics & Education",NON_RESPONSIVE,https://linkedin.com/in/melody-craff-phd-mba-md-mb-bchir-ms-ma-fahm-4340a2171,Databricks
+vikaskumar.garg@medtronic.com,Vikas,Garg,Mini Med,Chief Data Officer,NON_RESPONSIVE,https://linkedin.com/in/vikaskumargarg,BigQuery
+starr.villaflor@missionunderwriters.com,Starr,Villaflor,Mission US,"Director, Data And Solutions Architecture",NON_RESPONSIVE,https://linkedin.com/in/starr-villaflor,Databricks
+saurav.hamirwasia@mufgsecurities.com,Saurav,Hamirwasia Cfa Frm,"Mitsubishi UFJ Trust and Banking Corporation, New York Branch",Director - Head of Data Platform Solutions & Regulatory Risk Analytics - MUFG Securities (US & CAN),NON_RESPONSIVE,https://www.linkedin.com/in/saurav-hamirwasia-cfa-frm-48615391,Oracle
+neal.zandonella@msuaf.org,Neal,Zandonella,Montana State University Alumni Foundation,"Vp, Data & Information Services",NON_RESPONSIVE,https://linkedin.com/in/neal-zandonella-2baa6868,Power BI
+swroblewski@morningwalkusa.com,Steven,Wroblewski,Morning Walk,Vp/Director Analytics & Crm,NON_RESPONSIVE,https://linkedin.com/in/steven-wroblewski,BigQuery
+miia.hytonen@moter.ai,Miia,Hytönen,MOTER Technologies,"Director of Data Privacy, Security and Compliance",NON_RESPONSIVE,https://linkedin.com/in/miiahytonen,Databricks
+eric.myers@nc.gov,Eric,Myers,NC Office of State Human Resources,Deputy Chief Data Officer,NON_RESPONSIVE,https://www.linkedin.com/in/ericmyers83,Power BI
+nloyd@ncmic.com,Nicole,Loyd,NCMIC,"Director, Enterprise Data & Reporting",NON_RESPONSIVE,https://linkedin.com/in/nicole-loyd-1ab48864,Power Query
+mledonne@networkdistribution.com,Michael,Ledonne,Network Distribution,Director - Analytics & Supply Chain,NON_RESPONSIVE,https://linkedin.com/in/mvledonne,Tableau
+dprice5@schools.nyc.gov,David,Price,New York City Mayor's Office of Management and Budget,"Chief Data Officer, Founder and Lead, Business Technology Strategy Group, Early Childhood Education",NON_RESPONSIVE,https://www.linkedin.com/in/dprice5,SQL Server
+brendan.seidman@newyorkislanders.com,Brendan,Seidman,New York Islanders,"Senior Director, Business Intelligence & Analytics",NON_RESPONSIVE,https://linkedin.com/in/brendan-seidman-948151208,Tableau
+sholley@nordicnaturals.com,Sarah,Holley,Nordic Naturals,Director of Innovation & Insights,NON_RESPONSIVE,https://linkedin.com/in/sarah-holley-8475984,Snowflake
+jmckendry@novacore.com,John,McKendry,Novacore,Vice President of Data Analytics,NON_RESPONSIVE,https://www.linkedin.com/in/john-mckendry-b83766129,Tableau
+jtunning@novumhealth.com,Jennifer,Tunning,NovumHealth,VP of Analytics and Strategic Planning,NON_RESPONSIVE,https://linkedin.com/in/jennifer-tunning-lcsw-cpg-pmhc-16398549,Tableau
+bbarney@novusfoods.com,Barbara,Barney (Stidham),Novus Foods,Director of Business Intelligence,NON_RESPONSIVE,https://www.linkedin.com/in/barbara-barney-stidham-186b9168,Tableau
+jolene.borell@sapns2.com,Jolene,Anderson,NS2 Mission,"Vice President, Data Operations",NON_RESPONSIVE,https://linkedin.com/in/jolene-borell,Airflow
+claytonhoward@nuvative.com,Clayton,Howard,Nuvative,Director of Analytics & Risk Management,NON_RESPONSIVE,https://linkedin.com/in/the-clayton-howard,SQL Server
+daniel.wojta@officeally.com,Daniel,Wojta,Office Ally,Head of Data/VP of Advertising/Strategic Accounts,NON_RESPONSIVE,https://www.linkedin.com/in/daniel-wojta-20506559,Kafka
+keenan@officehours.com,Keenan,Goodman,Office Hours,Head of Expert Data Lab,NON_RESPONSIVE,https://linkedin.com/in/keenangoodman,RabbitMQ
+jonathon.george@odh.ohio.gov,Jonathon,George,Ohio BWC (official),Chief Data Officer,NON_RESPONSIVE,https://www.linkedin.com/in/jonathon-george-m-s-201b3418,Snowflake
+aaron.anzalone@omniapartners.com,Aaron,Anzalone,OMNIA Partners,Vice President of Data Architecture,NON_RESPONSIVE,https://linkedin.com/in/aaron-anzalone-b61996a,Snowflake
+srudroju@omnicable.com,Shiva,Rudroju,OmniCable,"Senior Director, It - Apps, Business Analysis, Data and Integrations",NON_RESPONSIVE,https://linkedin.com/in/shiva-rudroju,Power BI
+will.farrell@onecompany.com,Will,Farrell,ONE (Open Network Exchange),Director - Workforce Management & Analytics,NON_RESPONSIVE,https://linkedin.com/in/will-farrell-92120b187,Tableau
+alejandro.gonzalez@oneparkfinancial.com,Alejandro,GonzáLez Betancourt,One Park Financial,Director of Analytics,NON_RESPONSIVE,https://linkedin.com/in/alejandro-gonzlez-betancourt-335a7199,dbt
+laura.peters@oneworld.com,Laura,Peters (Peak),oneworld Alliance,"Director, Data Strategy & Insights",NON_RESPONSIVE,https://linkedin.com/in/laura-peters-peak,Tableau
+natalia.irmin@optimum.media,Natalia,Irmin,Optimum Media,"Vp, Partnerships, Product, & Data Solutions",NON_RESPONSIVE,https://linkedin.com/in/nataliairmin,BigQuery
+erin.whitney@ottimate.com,Erin,Whitney,Ottimate,Director of Edi and Data Operations,NON_RESPONSIVE,https://linkedin.com/in/erin-whitney-117573225,Looker
+towne.ba@pg.com,Bryan,Towne,P&G Ventures,"Head of Data & Analytics, Pampers Startup",NON_RESPONSIVE,https://www.linkedin.com/in/bryantowne,Tableau
+jake@paretoppc.com,Jake,Barufkin,Pareto Legal,"COO, Head of Analytics, & Co-Founder",NON_RESPONSIVE,https://www.linkedin.com/in/jbarufkin,Looker Studio
+edward@patterniq.com,Edward,Lee,PatternIQ,Director of Data,NON_RESPONSIVE,https://linkedin.com/in/edward-lee-2b8743162,dbt
+mike.karriker@pauldavis.com,Mike,Karriker,Paul Davis Restoration of South Central Wisconsin,Senior Director Business Intelligence,NON_RESPONSIVE,https://www.linkedin.com/in/mike-karriker-770a3544,Power BI
+matthew.demarte@penn-interactive.com,Matthew,De Marte,PENN Interactive,"Director Data Science, Sports Modeling",NON_RESPONSIVE,https://linkedin.com/in/matthew-de-marte-96a008127,BigQuery
+bgoverman@pmc.com,Brett,Goverman,Penske Media Corporation,"Associate VP, Data Strategy",NON_RESPONSIVE,https://linkedin.com/in/brett-goverman-a0543b58,BigQuery
+daniel@peopledatalabs.com,Daniel,Amaya,People Data Labs,VP Data,NON_RESPONSIVE,https://linkedin.com/in/daniel-amaya-100429129,BigQuery
+ddilella@peoplease.com,Dante,DiLella,Peoplease,Director Of Data Management And Analytics,NON_RESPONSIVE,https://linkedin.com/in/dante-dilella-69926265,SQL Server
+tony.birrittieri@pereviewsoftware.com,Tony,Birrittieri,Pereview Software,Vice President Data and Engineering,NON_RESPONSIVE,https://linkedin.com/in/tony-birrittieri-0a05662,Power BI
+mt@pharmacosmos.com,Mike,Townsend,Pharmacosmos Therapeutics Inc.,Director of Data Management,NON_RESPONSIVE,https://www.linkedin.com/in/michael-townsend-itprofessional,Fabric
+rvavilala@pharo.com,Ramu,V.,Pharo Management,Chief Data & Analytics Officer,NON_RESPONSIVE,https://linkedin.com/in/ramu-v-a316b910,Snowflake
+raroca@planitroi.com,Ronal,Aroca,PlanITROI,Director of Business Intelligence,NON_RESPONSIVE,https://linkedin.com/in/ronal-aroca-187045156,Power BI
+yefei@plus.ai,Yefei,Peng,PlusAI,"Vice President, Data",NON_RESPONSIVE,https://linkedin.com/in/yefei,Airflow
+patrick.condon@ppmamerica.com,Patrick,Condon,"PPM America, Inc.","Vice President, Porfolio Analytics",NON_RESPONSIVE,https://linkedin.com/in/patrick-condon-40b63612,SQL Server
+chowell@primerevenue.com,Claire,Howell,PrimeRevenue,Senior Director of Working Capital Insights,NON_RESPONSIVE,https://linkedin.com/in/claire-howell,SQL Server
+ali@tryprofound.com,Ali,Vaghar,Profound,Head of Data,NON_RESPONSIVE,https://linkedin.com/in/ali-vaghar-37920378,ClickHouse
+ian.russell@psychogenics.com,Ian,Russell,PsychoGenics,"Director, Data Services",NON_RESPONSIVE,https://linkedin.com/in/ian-russell-87521016,SAS
+jbedi@purchasingpower.com,Jagdeep,Bedi,Purchasing Power,Vice President  - Data Science | Analytics | Data Engineering | AI,NON_RESPONSIVE,https://www.linkedin.com/in/jag-bedi,Snowflake
+derek.edwards@qualifiedhealthai.com,Derek,Edwards,Qualified Health,"Founding Head of Data, Infrastructure and Security",NON_RESPONSIVE,https://linkedin.com/in/derek-edwards-229b3a38a,Databricks
+trenton.coomes@realcold.com,Trenton,Coomes,RealCold,Director of Business Analytics,NON_RESPONSIVE,https://linkedin.com/in/trenton-coomes-070a41141,Power BI
+mike.johnston@getrecharge.com,Michael,Johnston,Recharge,Sr. Director Data Product Management and Analytics,NON_RESPONSIVE,https://linkedin.com/in/michael-johnston-2049a719,BigQuery
+april.flynn@replimune.com,April,Flynn,Replimune,Director Quality Data Integrity,NON_RESPONSIVE,https://linkedin.com/in/april-flynn,SAS
+dbiswal@repscrubs.com,Deepti,Biswal-CSCP,RepScrubs®,Director - Supply Chain & Analytics,NON_RESPONSIVE,https://linkedin.com/in/deeptibiswal,Power BI
+dean.delapena@resonate.com,Dean,De La Peña,Resonate,"Vice President, Product | Agentic Saas, Data & Identity Strategy, and Activation",NON_RESPONSIVE,https://linkedin.com/in/dean-delapena,Snowflake
+spachunuri@revolutionparts.com,Sunny,Pachunuri,RevolutionParts,"Director, Data And Analytics",NON_RESPONSIVE,https://linkedin.com/in/sunny-pachunuri,BigQuery
+jay.pillai@rialtocapital.com,Jay,Pillai,Rialto Capital,"Director, Bi & Data & Analytics",NON_RESPONSIVE,https://linkedin.com/in/jay-pillai-02481482,Power BI
+gzewdie@rigel.com,Getie,Zewdie,Rigel Pharmaceuticals Inc.,Director of Data Science Solutions,NON_RESPONSIVE,https://linkedin.com/in/getie-zewdie-31898568,Tableau
+dorna@rivoholdings.com,Dorna,Shakoory (MBA),"RIVO Holdings, LLC",Head of Data Analytics and Business Intelligence,NON_RESPONSIVE,https://linkedin.com/in/dorna-shakoory-mba-a75753122,Snowflake
+nanxiang.ge@roivant.com,Nanxiang,Ge,Roivant,"VP, Head of Biometrics and Data Management",NON_RESPONSIVE,https://linkedin.com/in/nanxiang-ge-0036578,Boomi
+mark.r.glogowski@saint-gobain.com,Mark,Glogowski,Saint-Gobain Ceramics - SGP,Data and Analytics Director,NON_RESPONSIVE,https://www.linkedin.com/in/mark-glogowski-04b6593,Power BI
+wichman@scdatacenter.com,Matthew,Wichman,"SC DATA CENTER, INC.",Director of Data Warehousing,NON_RESPONSIVE,https://linkedin.com/in/matthew-wichman-457520263,Glue
+jmalavasi@scholarrock.com,Jeff,M.,Scholar Rock,"Associate Director, Information Security and Data Compliance",NON_RESPONSIVE,https://linkedin.com/in/jeff-malavasi,Snowflake
+aworrall@scsfinancial.com,Adam,Worrall,SCS,"Director, Investment Analytics",NON_RESPONSIVE,https://linkedin.com/in/adamworrall,Snowflake
+kkolehmain@stormbasketball.com,Kris,Kolehmain,Seattle Storm,Director Business Intelligence,NON_RESPONSIVE,https://linkedin.com/in/kriskolehmain,Snowflake
+ap@seed.com,Anna,Phillips,Seed Health,Chief Data Collection & Research Development Executive,NON_RESPONSIVE,https://linkedin.com/in/anna-phillips-89283b432,Snowflake
+akononovich@sffirecu.org,Alexandr,Kononovich,SF Fire Credit Union,Vice President of Data and Analytics,NON_RESPONSIVE,https://linkedin.com/in/alexandr-kononovich-9a09611,BigQuery
+kkakatur@sidecarhealth.com,Krishna,K.,Sidecar Health,"Head, Data Engineering",NON_RESPONSIVE,https://linkedin.com/in/kkakatur,Snowflake
+ahmer@silanano.com,Ahmer,Srivastava,"Sila Nanotechnologies, Inc.","Sr Director, Digital Manufacturing Solutions | Data Systems",NON_RESPONSIVE,https://linkedin.com/in/ahmersrivastava,Tableau
+mgreenwell@silverstatecu.com,Michelle,Greenwell-Twine,Silver State Schools Credit Union,"VP, Digital Strategy & Analytics",NON_RESPONSIVE,https://linkedin.com/in/shells12,Power BI
+preston@skylightframe.com,Preston,Due,Skylight,Director of Data,NON_RESPONSIVE,https://linkedin.com/in/preston-due,Snowflake
+rking@paylocity.com,Ryan,King,"Skywalker Holdings, LLC","Director of Data Science, Machine Learning Engineering, & AI Platforms",NON_RESPONSIVE,https://www.linkedin.com/in/rmking4,SQL Server
+francess@slavic401k.com,Frances,Sonara,Slavic401k,Director Data Integrity & Innovation,NON_RESPONSIVE,https://linkedin.com/in/frances-sonara-1b64b3423,Databricks
+suyin.lim@sony.com,Suyin,Lim,Sony Computer Entertainment France SA,"Chief of Staff to SVP, Product and Data",NON_RESPONSIVE,https://linkedin.com/in/suyinlim,Snowflake
+imartinez@speareducation.com,Isaac,Martinez,Spear Education,Director of Analytics,NON_RESPONSIVE,https://linkedin.com/in/isaacmarkm,BigQuery
+kunal@spotter.com,Kunal,Jangade,Spotter,"Director, Data Engineering",NON_RESPONSIVE,https://www.linkedin.com/in/kunaljangade,BigQuery
+zachryfloro@sprouts.com,Zachry,Floro,Sprouts Healthy Communities Foundation,Senior Director Data Science,NON_RESPONSIVE,https://www.linkedin.com/in/zachryjfloro,Databricks
+tberg@spshealth.com,Trond,Berg,SPS Health,"Vice President, Commercial Strategy & Analytics",NON_RESPONSIVE,https://linkedin.com/in/trond-berg-0a90a5109,Power BI
+elizabeth.scott@sbafla.com,Elizabeth,Scott,State Board of Administration of Florida,Director of Internal Audit - Investments and Data Analytics,NON_RESPONSIVE,https://linkedin.com/in/elizabeth-scott-cpa-cia-cida-12a38540,Tableau
+ksimeral@stellarising.com,Kristen,Simeral,Stella Rising,"Director, Digital Analytics",NON_RESPONSIVE,https://linkedin.com/in/kristensimeral,Looker
+cbriguet@stellarcyber.ai,Christophe,Briguet,Stellar Cyber,Sr. Director of Product Management - AI & Security Analytics,NON_RESPONSIVE,https://linkedin.com/in/cbriguet,Airflow
+mrivera@stoketherapeutics.com,Michelle,R. Rivera,Stoke Therapeutics,"Senior Director, Insights",NON_RESPONSIVE,https://linkedin.com/in/michellereisrivera,Power BI
+joel.griffin@strumplatform.com,Joel,Griffin,Strum Platform,Director Of Data Engineering,ACTIVE,https://linkedin.com/in/jbg11,Databricks
+andrea.palmiter@synd.io,Andrea,Palmiter,Syndio,"Director, Advice and Analytics",NON_RESPONSIVE,https://linkedin.com/in/andrea-palmiter,BigQuery
+hai.zhu@systimmune.com,Hai,Zhu,SystImmune,Chief Technology and Data Officer,NON_RESPONSIVE,https://linkedin.com/in/hai-zhu-9033a92a4,SAS
+brent@tavernresearch.com,Brent,M.,Tavern Research,Director of Engineering for Measurement & Insights,ACTIVE,https://linkedin.com/in/brent-j-miller,BigQuery
+lgraham@taxslayer.com,LuLu,Graham,TaxSlayer,"Director, Data and Analytics",NON_RESPONSIVE,https://linkedin.com/in/lulu-graham-4749898,SQL Server
+bghuman@techcu.com,Baldev,Ghuman,Technology Credit Union (Tech CU),Head of Data Management and Analytics,NON_RESPONSIVE,https://linkedin.com/in/bghuman,Power BI
+lucas.bohnenkamp@telcomconstruction.com,Lucas,Bohnenkamp,"Telcom Construction, LLC",Director of It & Business Analytics,NON_RESPONSIVE,https://linkedin.com/in/lucas-bohnenkamp-b16780268,Power BI
+mhielscher@hartz.com,Mary,Hielscher,The Hartz Mountain Corporation,Director Customer Insights,NON_RESPONSIVE,https://linkedin.com/in/mary-hielscher-1057b9288,Power BI
+kathryn.sauers@honest.com,Kathryn,Sauers,The Honest Company,Head of Consumer Insights,NON_RESPONSIVE,https://linkedin.com/in/kathryn-sauers-6b4535377,Metabase
+rcaoua@morningstarco.com,Ron,Caoua,The Morning Star Company,Director of Business Intelligence,NON_RESPONSIVE,https://linkedin.com/in/ron-caoua-6447a45,Fabric
+arlenne.munoz@use.salvationarmy.org,Arlenne,Munoz,The Salvation Army Southern California,Director of Data Analysis & Strategy,NON_RESPONSIVE,https://www.linkedin.com/in/arlenne-munoz-a27367b,Power BI
+jroberts@trendhealthpartners.com,Jeff,Roberts,Trend Health Partners,VP of Data & Analytics,ACTIVE,https://linkedin.com/in/jeff-roberts-5a7189b7,Step Functions
+ssetz@tritonclaims.com,Simone,Setz,Triton CMS for Programs,Head of Data and Analytics,NON_RESPONSIVE,https://www.linkedin.com/in/simone-setz-52375a58,SQL Server
+daniels@truerx.com,Daniel,Springer,True Rx Health Strategists,"Director, Data Services & Architecture",ACTIVE,https://linkedin.com/in/danielspringer,Power BI
+gvergeldedios@truecar.com,Gabriel,Vergel De Dios,"TrueCar, Inc.","Director, Data Operations",NON_RESPONSIVE,https://linkedin.com/in/gabrielvergeldedios,Redshift
+kyle.dahlgren@truitycu.org,Kyle,Dahlgren,Truity Credit Union,"Svp, Digital, Data & Software Engineering",NON_RESPONSIVE,https://linkedin.com/in/kyledahlgren,Snowflake
+vikash.pandey@trustonefinancial.org,Vikash,Pandey,TruStone Financial Credit Union,"Vice President, Data Science and Analytics",NON_RESPONSIVE,https://linkedin.com/in/vikashpandeypmp,Looker
+nathan.ma@navy.mil,Nathan,Ma,U.S. Fleet Forces Command,"Chief Data Officer, Office of Inspector General",NON_RESPONSIVE,https://www.linkedin.com/in/nathanma91,Power BI
+courtney.cole@uniphar.us,Courtney,Cole,Uniphar | Medical,"Associate Director, Data Management",NON_RESPONSIVE,https://linkedin.com/in/courtney-cole-5ba9527,Power BI
+keri.williams@uewhealth.com,Keri,Williams,United Energy Workers Healthcare,Director of Data Analytics,NON_RESPONSIVE,https://linkedin.com/in/keriwilliams45,Snowflake
+bao.nguyen@uplabs.us,Bao,Nguyen,UP.Labs,Venture Head of Geo Data Science,ACTIVE,https://linkedin.com/in/bao-d-nguyen,Databricks
+jordi.guillen@us.urgo.com,Jordi,Guillén Gutiérrez,Urgo Medical Canada,Director of Commercial Excellence and Analytics,NON_RESPONSIVE,https://linkedin.com/in/jordi-guillén-gutiérrez-aa4a5277,Power BI
+tuckerp@uccu.com,Tucker,Pinder,Utah Community Credit Union (UCCU),Director of Business Intelligence,NON_RESPONSIVE,https://linkedin.com/in/tucker-pinder-21444b201,BigQuery
+sai.sadhankumar@utahspromise.org,Sai,Sadhankumar,Utah's Promise,Data & Reporting Director,ACTIVE,https://linkedin.com/in/saisd2804,Fabric
+aracelis.torres@veranahealth.com,Aracelis,Torres,Verana Health,Chief Data and Science Officer,ACTIVE,https://linkedin.com/in/aracelistorres,Databricks
+dan@vetcove.com,Dan,Holmqvist,Vetcove,Head of Data,NON_RESPONSIVE,https://linkedin.com/in/dan-holmqvist-64866623,Tableau
+andrzejkupraszewicz@veterinaryunited.com,Andrzej,Kupraszewicz,Veterinary United,Director of Analytics,ACTIVE,https://linkedin.com/in/andrzej-kupraszewicz-1311b598,Looker
+jae.r@virtualitics.com,Jae,Ro,Virtualitics,Principal Machine Learning Engineer | Head of Machine Learning Engineering,NON_RESPONSIVE,https://linkedin.com/in/jaero1,Snowflake
+jeff.jacobs@virtuous.org,Jeff,Jacobs,Virtuous,Director of Data Operations,NON_RESPONSIVE,https://linkedin.com/in/jeff-jacobs-30354863,Snowflake
+dseger@valenzhealth.com,David,Seger,Vālenz Health®,"Senior Vice President, Data",NON_RESPONSIVE,https://linkedin.com/in/davidseger,Snowflake
+eric.risher@walmart.com,Eric,Risher,Walmart Data Ventures,Head of Data Governance and Product Analytics,NON_RESPONSIVE,https://linkedin.com/in/ericrisher,Kafka
+irene.vidyanti@watech.wa.gov,Irene,Vidyanti,Washington State Office of the Insurance Commissioner,State Chief Data Officer,ACTIVE,https://www.linkedin.com/in/irene-vidyanti-29a42724,Snowflake
+smygind@westcongress.com,Scott,Mygind,WestCongress Insurance Services LLC,"Vice President, Chief Data And Business Strategy Officer",NON_RESPONSIVE,https://linkedin.com/in/scott-mygind,Power BI
+gwilliams@westernvetpartners.com,Gena,Williams,Western Veterinary Partners,Director of Enterprise Data Engineering,NON_RESPONSIVE,https://linkedin.com/in/gena-williams-94791b51,Snowflake
+shawn.horswill@worktrucksolutions.com,Shawn,Horswill,Work Truck Solutions,Chief Data Officer,ACTIVE,https://linkedin.com/in/shawn-horswill,BigQuery
+david.libesman@workwave.com,David,Libesman,WorkWave,"Svp & Gm, Ai & Data Analytics Business Unit",ACTIVE,https://linkedin.com/in/davidlibesman,Snowflake
+csullivan@xenon-pharma.com,Chris,Sullivan,Xenon Pharmaceuticals Inc.,"Director, Commercial Data Management",NON_RESPONSIVE,https://linkedin.com/in/chris-sullivan-b06b1341,Snowflake
+avoleti@xsolis.com,Anurag,Voleti,Xsolis,Vice President of Data Science,ACTIVE,https://linkedin.com/in/anuragvoleti,SQL Server
+emma.luo@yamibuy.com,Emma,Luo,Yami,Director of Analytics,ACTIVE,https://www.linkedin.com/in/emma-luo-a39b3a81,Tableau
+raphael@zello.com,Raphael,Varieras,Zello,Svp Ai and Data,NON_RESPONSIVE,https://linkedin.com/in/raphaelvarieras,Snowflake
+ngottier@zushealth.com,Nicholas,Gottier,Zus Health,Director of Finance and Analytics,NON_RESPONSIVE,https://linkedin.com/in/nicholasgottier,BigQuery
+elooft@1800flowers.com,Ed,Looft,1-800-Flowers.com,"Director, Data Management & Crm",ACTIVE,https://linkedin.com/in/ed-looft-8528953,Hightouch
+adam.kuyrkendall@sciplay.com,Adam,Kuyrkendall,Alictus,Director of Data Engineering,NON_RESPONSIVE,https://linkedin.com/in/adam-kuyrkendall-54a74131,Tableau
+karthikb@appcard.com,Karthik,B.,"AppCard, Inc.",Director of Data Operations,ACTIVE,https://linkedin.com/in/kxbnb,Sisense
+chanks@apprissretail.com,Chris,Hanks,Appriss Retail,"Director, Data Sciences",NON_RESPONSIVE,https://linkedin.com/in/chris-hanks-39189350,Snowflake
+mkeyes@agoc.com,Michael,Keyes,Armstrong Group,Director Business Intelligence,NON_RESPONSIVE,https://linkedin.com/in/michael-keyes-81853a69,Power BI
+corysakashita@beyond.com,Cory,Sakashita,"Bed Bath & Beyond, Inc.",Director of Business Intelligence,NON_RESPONSIVE,https://linkedin.com/in/corysakashita,SAS
+dfox@berkleymms.com,Deborah,Fox,Berkley Medical Management Solutions (a Berkley Company),Avp Of Operational Analytics,ACTIVE,https://linkedin.com/in/deborah-fox-755487132,Kafka
+chris.norris@bicyclehealth.com,Chris,Norris,Bicycle Health,"Chief Technology and Product Officer (Engineering, Product, Analytics, Infosec and It)",ACTIVE,https://linkedin.com/in/chrisn,Looker
+dylan@brightresearchpartners.com,Dylan,Lukes,Bright Research,"Vice President, Statistics & Data Management",NON_RESPONSIVE,https://linkedin.com/in/dylan-lukes-056740b6,SAS
+kerri.fortune@britbox.com,Kerri,Fortune,BritBox,"Senior Director, Research & Insights",ACTIVE,https://linkedin.com/in/kerrifortune,Looker
+claire.young@brooklinen.com,Claire,Cavalier,Brooklinen,Director of Analytics,ACTIVE,https://linkedin.com/in/claire-cavalier-31b267131,Snowflake
+aharvey@buxtonco.com,Adrian,Harvey,Buxton,"Senior Vice President Operations, Analytics",ACTIVE,https://linkedin.com/in/adrian-harvey-mba-86846614,Looker Studio
+brosenkranz@blackhawks.com,Ben,Rosenkranz,Chicago Blackhawks,"Vice President, Strategy & Analytics",BOUNCED,https://linkedin.com/in/benrosenkranz,Snowflake
+kory.kittle@childrenshospitals.org,Kory,Kittle,Children’s Hospital Association,"Vice President, Analytics",BOUNCED,https://linkedin.com/in/kory-kittle-72a23331,Snowflake
+russellm@myconsumers.org,Russ,Moore,Consumers Credit Union,Vice President Enterprise Data Solutions,BOUNCED,https://linkedin.com/in/drussellmoore,Snowflake
+jolene.reini@contexture.org,Jolene,Reini,Contexture,"Director, Data Insights & Population Health",BOUNCED,https://linkedin.com/in/jolene-reini,Tableau
+patrick.johnsen@creditgenie.com,Patrick,Johnsen,Credit Genie,"Director, Data & Ai Infrastructure",BOUNCED,https://linkedin.com/in/patrick-johnsen-0105b936b,Snowflake
+mary.wallen@curology.com,Mary,(Gokanakonda) Wallen,Curology,Head of Market Research & Insights,BOUNCED,https://linkedin.com/in/marypwallen,Snowflake
+jacob.hyatt@maritz.com,Jacob,Hyatt,Engagement Solutions by Maritz,"Director, Data Insights & Analytics",BOUNCED,https://linkedin.com/in/jacob-hyatt-55499348,Oracle Analytics
+kyoddha@esperion.com,Kunaal,Yoddha,Esperion,Sr. Director of Commercial Analytics,BOUNCED,https://linkedin.com/in/kunaal-yoddha-mba-72a3492,Tableau
+kclements@farmjournal.com,Kelly,Clements,Farm Journal,"Director, Data Architecture",BOUNCED,https://www.linkedin.com/in/kelly-clements-761473a,Looker
+jeanne.plater@gstv.com,Jeanne,Plater,GSTV,"Vp, Finance, Planning & Analytics",BOUNCED,https://linkedin.com/in/jeanne-plater-b0a9829,Tableau
+bscott@gwkinvest.com,Bryan,Scott,GW&K Investment Management,"Partner, Director of Enterprise Data & Analytics",BOUNCED,https://linkedin.com/in/bryan-scott-cfa-91456286,Power BI
+esther.lee@havi.com,Esther,Lee,HAVI Belgium,Director Data Science,BOUNCED,https://www.linkedin.com/in/esther-lee-371748a,Databricks
+john.livezey@ralliant.com,John,Livezey,Hengstler-Dynapar,Head Hr Technology & Analytics,BOUNCED,https://linkedin.com/in/john-livezey-05a73713,Power BI
+olga.verbytska@highlights.com,Olga,Verbytska,Highlights for Children,"Senior Director, Analytics",BOUNCED,https://linkedin.com/in/olga-verbytska-28116126,Power Query
+nsheth@imagineteam.com,Nihar,Sheth,"ImagineSoftwareTM (Technology Partners, LLC)",Director of Data Science & Software Engineering - Radnav,BOUNCED,https://linkedin.com/in/nihar-sheth-mle,Airflow
+toddmccollum@jackentertainment.com,Todd,McCollum,JACK Entertainment,Director of Business Intelligence and Enterprise Datawarehouse,BOUNCED,https://linkedin.com/in/todd-mccollum,BigQuery
+yulia.shchadilova@kensho.com,Yulia,Shchadilova,Kensho Technologies,Interim Director of Machine Learning,BOUNCED,https://linkedin.com/in/shchadilova,Airflow
+boyd.stewart@klasresearch.com,Boyd,Stewart,KLAS Research,Chief Insights Officer,BOUNCED,https://linkedin.com/in/boyd-stewart-5a329461,SQL Server
+lauren.buch@lark.com,Lauren,Buch,Lark Health,Interim Head of Research and Insights,BOUNCED,https://linkedin.com/in/lauren-buch,Snowflake
+terri.prisco@masco.com,Terri,Prisco,Masco Support Services,"Director, Market Research & Insights",BOUNCED,https://linkedin.com/in/terripriscoprofile,Tableau
+dustin.scheppmann@mastec.com,Dustin,Scheppmann,MasTec Power Delivery,Director: Resource Management & Analytics,BOUNCED,https://linkedin.com/in/dustin-scheppmann-ba17a941,Power BI
+blake.gillan@merchsource.com,Blake,Gillan,MerchSource,"Director, Technology Data Services, Dtc & Business Relationship Management",BOUNCED,https://linkedin.com/in/gillan-blake,Tableau
+rmalla@us.mufg.jp,Rama,Malla,"Mitsubishi UFJ Trust and Banking Corporation, New York Branch","Director, Head of Data Pipelines, Data Management & Delivery",BOUNCED,https://www.linkedin.com/in/rama-malla-27725914,Oracle
+jewald@ncmic.com,Justin,Ewald,NCMIC,"Director, Actuarial Analytics & Strategy",BOUNCED,https://linkedin.com/in/justin-ewald-acas-maaa-a3781072,Power Query
+ewiehardt@njpac.org,Erik,Wiehardt,New Jersey Performing Arts Center,Director Crm and Ticketing Data,BOUNCED,https://linkedin.com/in/erik-wiehardt-9a397628a,Tableau
+jberry@schools.nyc.gov,Jackson,Berry,New York City Mayor's Office of Management and Budget,Director of Data Engineering,BOUNCED,https://www.linkedin.com/in/jrberry,SQL Server
+raivo.murnieks@das.ohio.gov,Raivo,Murnieks,Ohio BWC (official),State Chief Data Officer,BOUNCED,https://www.linkedin.com/in/raivo-murnieks-93a25026,Snowflake
+rfalconio@omnimax.com,Rich,Falconio,OmniMax,Director of Business Intelligence,BOUNCED,https://linkedin.com/in/rich-falconio-647272127,Tableau
+ann.lush@us.panasonic.com,Ann,Lush,Panasonic Connect North America,"Associate Director, Supply Chain & Master Data",BOUNCED,https://linkedin.com/in/ann-lush-00aa4365,Azure Data Factory
+brett@sapphireventures.com,Brett,Ripperger,Sapphire Partners,"Director, Investor Reporting & Business Analytics",BOUNCED,https://linkedin.com/in/brett-ripperger-cpa-085468a7,ClickHouse
+pfeeney@stormbasketball.com,Peter,Feeney,Seattle Storm,Director of Scouting & Analytics,BOUNCED,https://linkedin.com/in/peter-feeney-865a318b,Snowflake
+gvenkatesan@techcu.com,Gopinath,Venkatesan,Technology Credit Union (Tech CU),"Director of Database, Business Intelligence & Analytics",BOUNCED,https://linkedin.com/in/gopitv,Power BI
+mrehm@triadfs.com,Melissa,Rehm,"Triad Financial Services, Inc.",Svp Floorplan And Data Entry,BOUNCED,https://linkedin.com/in/melissa-rehm-155287138,Tableau
+german.iakovlev@unity.com,German,Iakovlev,"Unity South APAC (SEA, ANZ, IND Subcont.)","Director, Bi And Product Analytics",BOUNCED,https://linkedin.com/in/germaniakovlev,BigQuery
+jdiiulio@vir.bio,Julia,Di Iulio,"Vir Biotechnology, Inc.","Senior Director, Data Science",BOUNCED,https://linkedin.com/in/julia-di-iulio-28a79923,Snowflake
+mfelix@actylis.com,Marlene,Felix,Actylis,VP Global IT,BOUNCED,https://linkedin.com/in/marlene-felix-1ab35912a,Tableau
+jlauria@allieddigestivehealth.com,Joyce,Lauria,Allied Digestive Health,Chief Financial Officer,BOUNCED,https://linkedin.com/in/joyce-lauria,Tableau
+plazarski@americanfreedomins.com,Peter,Lazarski,American Freedom Insurance Company,Director of IT,BOUNCED,https://linkedin.com/in/peter-lazarski-302b7a28,Tableau
+mferrara@bakenjoy.com,Michael,Ferrara,"Bake'n Joy Foods, Inc.",Director of Information Technology,BOUNCED,https://linkedin.com/in/michael-ferrara-503a1238,Tableau
+billkern@curtze.com,Bill,Kern,C.A. Curtze Co.,Director of Information Technology,BOUNCED,https://linkedin.com/in/bill-kern-449262266,Power Query
+dmanley@catalystcorp.org,David,Manley,Catalyst Corporate Federal Credit Union,"Vice President, Technology Development",BOUNCED,https://linkedin.com/in/manleyd,Power BI
+chead@ccof.org,Chris,Head,CCOF,Director of Information Technology,BOUNCED,https://linkedin.com/in/headc,Tableau
+jrudisill@centralwcu.org,Joey,Rudisill,Central Willamette Credit Union,Chief Information Officer,BOUNCED,https://linkedin.com/in/rudisill,Power BI
+jobryant@corestream.com,John,O'Bryant,Corestream,Vp Of Technology,BOUNCED,https://linkedin.com/in/johnobryant,Power BI
+jxiao@ces-ltd.com,Jin,Xiao,Customized Energy Solutions,Director of Software Development and Architecture,BOUNCED,https://linkedin.com/in/jin-xiao-995b38156,SQL Server
+bbutler@dmp.com,Brad,B.,Digital Monitoring Products,Director of Information Technology,BOUNCED,https://linkedin.com/in/bradlbutler,Qlik Sense
+cdonnelly@empowerfranchising.com,Chris,Donnelly,Empower Brands,Vice President of Information Technology,BOUNCED,https://linkedin.com/in/cjd013,Power BI
+bschoonover@fisherind.com,Ben,Schoonover,Fisher Industries,Chief Operating Officer,BOUNCED,https://linkedin.com/in/ben-schoonover-74a5262a,Power BI
+jim.moore@fralia.com,Jim,Moore,Fralia Co & Associates,Mfg Rep - Business Owner,BOUNCED,https://linkedin.com/in/jim-moore-60900426,Power BI
+kglazer@glazer.com,Kevin,Glazer,Glazer Properties,Owner,BOUNCED,https://linkedin.com/in/kevin-glazer-90b45815b,Power BI
+nosborn@karmak.com,Neil,Osborn,Karmak,Vice President of Software Development,BOUNCED,https://linkedin.com/in/neil-osborn-52637a203,SQL Server
+tarun@kbhindustrial.com,Tarun,Ganeriwal,KBH Industrial,President Founder,BOUNCED,https://linkedin.com/in/tarun-ganeriwal-09b820,Spark
+philippe@kikoff.com,Philippe,Clavel,Kikoff,Chief Technology Officer,BOUNCED,https://linkedin.com/in/pclavel,Snowflake
+kheisey@kinseysinc.com,Kelsey,Heisey,Kinsey's,Chief Operating Officer,BOUNCED,https://linkedin.com/in/kelsey-heisey-16831986,SQL Server
+jrubal@lbclinic.org,Jorge,Rubal,Laguna Beach Community Clinic,Chief Executive Officer,BOUNCED,https://linkedin.com/in/jorge-rubal-250469173,BusinessObjects
+jpuleio@legalaidpbc.org,John,Puleio,"Legal Aid Society of Palm Beach County, Inc.",Chief Financial Officer,BOUNCED,https://linkedin.com/in/john-puleio-12275525,Power Query
+sasankh.bc@legitscript.com,Sasankh,Bc,LegitScript,"Director of Engineering | Ai, Systems Architecture & Platform Engineering",BOUNCED,https://linkedin.com/in/bcsasankh,Snowflake
+drozar@lindfastgrp.com,Dean,Rozar,LindFast Solutions Group,VP of IT,BOUNCED,https://linkedin.com/in/dean-rozar-476454113,Power BI
+benbaer@lnc-online.com,Ben,Baer,Livestock Nutrition Center LLC,President,BOUNCED,https://linkedin.com/in/ben-baer-5627714,Snowflake
+xshe@lunarenergy.com,Xu,She,Lunar Energy,Senior Director of Engineering,BOUNCED,https://linkedin.com/in/xu-she-ph-d-89114417,Vertica
+vaskomitanov@machindustries.com,Vasko,Mitanov,Mach Industries,Head of Software,BOUNCED,https://linkedin.com/in/vaskomitanov,Parquet
+cmartin@maddoxindustrial.com,Cory,Martin,Maddox Industrial Group (MIG),President,BOUNCED,https://linkedin.com/in/cory-martin-255915137,Power BI
+jmcgurran@mgcdiagnostics.com,Jim,McGurran,MGC Diagnostics,"Senior Vice President - Global R&D, Qa/Ra & It",BOUNCED,https://linkedin.com/in/jim-mcgurran-mba-30553113,Tableau
+mfox@monticelloam.com,Marc,Fox,"MONTICELLOAM, LLC",Chief Operating Officer,BOUNCED,https://linkedin.com/in/marc-fox-33436210,Snowflake
+daniel.tierney@pivotal.aero,Daniel,Tierney,Pivotal,Director of Software Engineering,BOUNCED,https://linkedin.com/in/daniel-tierney-944a7525,BigQuery
+donda@rawsugarliving.com,Donda,Mullis,Raw Sugar Living,Co-Founder & Cmo,BOUNCED,https://linkedin.com/in/dondamullis,Power BI
+cjaramillo@sightmd.com,Christian,Jaramillo,SightMD,It Director,BOUNCED,https://linkedin.com/in/christian-jaramillo-b25540145,Alteryx
+mgreen@tenexcm.com,Michael,Green,Tenex Capital Management,Ceo,BOUNCED,https://linkedin.com/in/michael-green-33a14024,Snowflake
+rdurso@thegenesisgroup.org,Ray,Durso,The Genesis Group,Chief Executive Officer,BOUNCED,https://linkedin.com/in/ray-durso-8ab1b6243,SQL Server
+chris@todyl.com,Chris,Weibel,Todyl,Vice President of Engineering,BOUNCED,https://linkedin.com/in/chris-weibel-84b55b2,ClickHouse
+tadeshakin@axonicinsurance.com,Toon,Adeshakin,Axonic Insurance,Director of Operations & Technology Liaison,ACTIVE,https://linkedin.com/in/toon-adeshakin-047476323,Looker
+jvandeventer@bakenjoy.com,Jenna,Van Deventer,"Bake'n Joy Foods, Inc.",Chief Financial Officer,ACTIVE,https://linkedin.com/in/jenna-van-deventer-958533b,Tableau
+wferguson@bcsf.com,Wendell,Ferguson,BCS Financial Corporation,Head Of Information Technology and Chief Information Security Officer,ACTIVE,https://linkedin.com/in/wendellferguson,Power BI
+ethieberger@burfordcapital.com,Ed,Thieberger,Burford Capital,Chief Information Officer,ACTIVE,https://linkedin.com/in/ed-thieberger-2305754,Snowflake
+sandra.brennan@burkert-usa.com,Sandra,Brennan,Burkert USA Corp,Nafta Director of Finance,ACTIVE,https://linkedin.com/in/sandra-brennan-0b061413,Power BI
+frank.hutchison@caireinc.com,Frank,Hutchison,CAIRE Inc.,"Global Vice President, Information Technology",ACTIVE,https://linkedin.com/in/frank-hutchison,Power BI
+david.velasquez@cascadeloans.com,David,Velasquez,Cascade Financial Services,Vp - Head of Infrastructure,ACTIVE,https://linkedin.com/in/dsvel,SQL Server
+bganey@catalystcorp.org,Brad,Ganey,Catalyst Corporate Federal Credit Union,Svp-Chief Operating Officer,ACTIVE,https://linkedin.com/in/brad-ganey-87800b121,Power BI
+bdillard@mariettaga.gov,Brian,Dillard,City of Marietta,Owner operator in trucking.,ACTIVE,https://linkedin.com/in/brian-dillard-4b44381a1,SQL Server
+narisa.wild@clarionevents.com,Narisa,Wild,Clarion Events Inc. - North America,Chief Digital Officer (Cdo) Clarion Events North America,ACTIVE,https://linkedin.com/in/narisawild,Looker Studio
+cmcbride@connselmer.com,Carey,McBride,Conn Selmer,Director of Information Technology Infrastructure,ACTIVE,https://linkedin.com/in/carey-mcbride-60a936138,Power BI
+ejohnston@empowerfranchising.com,Erich,Johnston,Empower Brands,"Director of It, Strategic Initiatives",ACTIVE,https://linkedin.com/in/erich-johnston-cfe-49557a64,Power BI
+gzellner@evergreentrading.com,Gordon,Zellner,Evergreen Trading,Ceo & Founder,ACTIVE,https://linkedin.com/in/gordon-zellner-73766010,Snowflake
+gdowling@feg.com,Gregory,Dowling,FEG Investment Advisors,Managing Principal and Chief Information Officer and Head of Research,ACTIVE,https://linkedin.com/in/gregory-dowling-cfa-caia,Tableau
+david.sherburne@himarley.com,David,Sherburne,Hi Marley,Director of Finance,ACTIVE,https://linkedin.com/in/david-sherburne-5099362a4,Looker
+jholler@team-iha.org,Joe,Holler,Illinois Health and Hospital Association,Vice President of Finance,ACTIVE,https://linkedin.com/in/joe-holler-b90a7b78,Tableau
+mgoeke@r717.net,Michael,Goeke,"Innovative Refrigeration Systems, Inc.",Chief Financial Officer,ACTIVE,https://linkedin.com/in/michael-goeke-931b0863,Tableau
+jadler@jimadler.com,Jim,Adler,Jim Adler & Associates,Owner,ACTIVE,https://linkedin.com/in/jim-adler-0983005,Snowflake
+griggen@jbrec.com,Gentry,Riggen,John Burns Research and Consulting,Director of Software Engineering,ACTIVE,https://linkedin.com/in/gentryriggen,dbt
+steve@lamexfoods.us,Steve,Anderson,"Lamex Foods, Inc",President,ACTIVE,https://linkedin.com/in/steve-anderson-0603399,Fabric
+pisaacs@leedo.com,Parrish,Isaacs,Leedo Cabinets LLC,Chief Financial Officer,ACTIVE,https://linkedin.com/in/parrish-isaacs-367aa8345,Power BI
+oqari@logicbroker.com,Omar,Qari,Logicbroker,CEO,ACTIVE,https://linkedin.com/in/oqari,Databricks
+kpalamar@lpanalyst.com,Katita,Palamar,LP Analyst,"Co-Founder, Portfolio Data + Technology",ACTIVE,https://linkedin.com/in/katitapalamar,Fabric
+james@nexgenfi.com,James,Shanahan,NexGen Financial,Chief Executive Officer,ACTIVE,https://linkedin.com/in/james-shanahan-552244351,Snowflake
+dlazzaro@nossaman.com,Derek,Lazzaro,Nossaman LLP,Chief Information Officer,ACTIVE,https://linkedin.com/in/derek-lazzaro-jd-cissp-cipp-us-58189812,Power Query
+john.ln@oneparkfinancial.com,John,Lie-Nielsen,One Park Financial,Chief Executive Officer,ACTIVE,https://linkedin.com/in/john-lie-nielsen,dbt
+gary.keefer@orbus.com,Gary,Keefer,Orbus,Chief Executive Officer,ACTIVE,https://linkedin.com/in/gary-keefer-8a1397b,Power BI
+c.yanke@pacificsteelgroup.com,Chris,Yanke,Pacific Steel Group,President,ACTIVE,https://linkedin.com/in/chris-yanke-87610631,SQL Server
+tremon.everett@pharmacareus.com,Tremon,Everett,PharmaCare US,Finance and Analytics Manager,ACTIVE,https://linkedin.com/in/tremon-everett,Tableau
+milan.chutake@protegrity.com,Milan,Chutake,Protegrity,Vice President of Engineering,ACTIVE,https://linkedin.com/in/m-c-4770407,BigQuery
+jonathan.gerson@lgcgroup.com,Jonathan,Gerson,SeraCare Clinical Diagnostics,"Head of It, Diagnostics & Genomics",ACTIVE,https://linkedin.com/in/jonathan-gerson,Snowflake
+wcollatos@spectrumequity.com,William,Collatos,Spectrum Equity,Co-founder/ managing Director,ACTIVE,https://linkedin.com/in/william-collatos-062229132,BigQuery
+sfusco@spencersavings.com,Steve,Fusco CMA CFM MBA,Spencer Savings Bank,Chief Financial Officer / EVP,ACTIVE,https://linkedin.com/in/steve-fusco-cma-cfm-mba-5457333,Tableau
+rvivyan@sylvan-inc.com,Ric,Vivyan,"Sylvan, Inc.",Director of Information Technology,ACTIVE,https://linkedin.com/in/rvivyan,Power BI
+walter.mullen@trexis.com,Walter,Mullen,Trexis Insurance,Chief Information Officer,ACTIVE,https://linkedin.com/in/walter-mullen-6588a61ba,Cognos
+lsims@trovebrands.com,Lynn,Sims,Trove Brands,Chief Financial Officer,ACTIVE,https://linkedin.com/in/lynn-sims-cpa-6b678533,Snowflake
+vikash.pandey@trustone.org,Vikash,Pandey,TruStone Financial Credit Union,"Vice President, Data Science and Analytics",ACTIVE,https://linkedin.com/in/vikashpandeypmp,Looker
