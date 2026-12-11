@@ -93,7 +93,7 @@ th{{font-weight:400;color:#56627a;font-size:9.5px;border-bottom:1px solid #b9c1c
 <div class="card" style="margin-top:8px"><div class="ct">Best message in running campaigns</div><table class="num"><tr><th>Rep</th><th class="L">Subject line</th><th>Delivered</th><th>Replies</th><th>Reply rate</th></tr>{best}</table></div>
 <div class="foot">LinkedIn numbers are LinkedIn's own reporting; "responses" are InMail button clicks. Email replies exclude auto-replies. Meetings are booked through your HubSpot link, which LinkedIn can't see.</div>
 <div class="pb"></div>
-<div class="hdr"><div><h1>This week's leads</h1><div class="sub">Full contact details are in your Google Sheet</div></div><div class="rt"><b>{period}</b></div></div>
+<div class="hdr"><div><h1>This week's leads</h1><div class="sub">Everyone who replied positively or submitted the LinkedIn form this week</div></div><div class="rt"><b>{period}</b></div></div>
 <h2><i style="background:#3a78c9"></i>LinkedIn InMail ads · {li["leads"]} leads</h2>
 <table class="leads"><tr><th>Name</th><th>Title</th><th>Company</th><th>Date</th><th>Campaign</th></tr>{lirows}</table>
 <h2><i style="background:#2a9d8f"></i>Cold email · {cold} positive replies</h2>
