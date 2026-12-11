@@ -31,8 +31,8 @@ svg.append('</svg>'); svg=''.join(svg)
 maxr=max(r['interested']+r['maybe'] for r in reps)
 repbars=''.join(f'<div class="hb"><span class="hl">{e(r["name"])}</span><span class="bar" style="width:{95*(r["interested"]+r["maybe"])/maxr:.0f}px;background:#2a9d8f"></span><b>{r["interested"]+r["maybe"]}</b></div>' for r in reps)
 def prow(lbl,p): return f'<tr><td>{lbl}</td><td>{money(p["spend"])}</td><td>{n(p["sends"])}</td><td>{pct(p["open_rate"])}</td><td>{p["clicks"]}</td><td>{p["leads"]}</td><td>{money(p["cpl"])}</td></tr>'
-coldrows=''.join(f'<tr><td>{e(r[1])}</td><td>{e(trunc(r[3],38))}</td><td>{e(trunc(r[2],30))}</td><td>{e(r[4])}</td><td class="q">“{e(trunc(r[6],120))}”</td></tr>' for r in D['cold_leads'])
-lirows=''.join(f'<tr><td>{e(r[1]+" "+r[2])}</td><td>{e(r[3])}</td><td>{e(r[4])}</td><td>{e(r[0][5:].replace("-","/"))}</td><td>{e(r[7])}</td></tr>' for r in D['li_leads'])
+coldrows=''.join(f'<tr><td>{e(r[0][5:].replace("-","/"))}</td><td>{e(r[1])}</td><td>{e(trunc(r[3],34))}</td><td>{e(trunc(r[2],26))}</td><td class="em">{e(r[7] if len(r)>7 else "")}</td><td>{e(r[4])}</td><td class="q">“{e(trunc(r[6],110))}”</td></tr>' for r in D['cold_leads'])
+lirows=''.join(f'<tr><td>{e(r[0][5:].replace("-","/"))}</td><td>{e(r[1]+" "+r[2])}</td><td>{e(r[3])}</td><td>{e(r[4])}</td><td class="em">{e(r[5])}</td><td>{e(r[7])}</td></tr>' for r in D['li_leads'])
 best=''.join(f'<tr><td>{e(r["short"])}</td><td class="L">{e(r["best"])}</td><td>{n(r["delivered"])}</td><td>{r["replies"]}</td><td>{r["rate"]}</td></tr>' for r in reps)
 reptab=''.join(f'<tr><td>{e(r["name"])}</td><td>{r["interested"]}</td><td>{r["maybe"]}</td><td>{r["interested"]+r["maybe"]}</td><td>{n(r["emailed"])}</td></tr>' for r in reps)
 reptab+=f'<tr class="tot"><td>Total</td><td>{sum(r["interested"] for r in reps)}</td><td>{sum(r["maybe"] for r in reps)}</td><td>{cold}</td><td>{n(emailed)}</td></tr>'
@@ -64,7 +64,7 @@ th{{font-weight:400;color:#56627a;font-size:9.5px;border-bottom:1px solid #b9c1c
 .hb{{display:flex;align-items:center;margin:9px 0}} .hl{{width:118px}} .bar{{height:13px;border-radius:2px;margin-right:7px}} .mut{{color:#56627a}}
 .notes li{{margin:3px 0}} .notes ul{{margin:4px 0 0 16px;padding:0}}
 .foot{{font-size:9px;color:#56627a;margin-top:4px}}
-.pb{{page-break-before:always}} .q{{font-style:italic}} .leads td{{font-size:9.5px}}
+.pb{{page-break-before:always}} .q{{font-style:italic}} .leads td{{font-size:9.5px}} .em{{word-break:break-all}}
 </style></head><body>
 <div class="hdr"><div><h1>Intero weekly lead report</h1><div class="sub">Cold email + LinkedIn InMail ads</div></div><div class="rt"><b>{period}</b><br>Prepared by Veth Group</div></div>
 <div class="kpis">
@@ -95,8 +95,8 @@ th{{font-weight:400;color:#56627a;font-size:9.5px;border-bottom:1px solid #b9c1c
 <div class="pb"></div>
 <div class="hdr"><div><h1>This week's leads</h1><div class="sub">Everyone who replied positively or submitted the LinkedIn form this week</div></div><div class="rt"><b>{period}</b></div></div>
 <h2><i style="background:#3a78c9"></i>LinkedIn InMail ads · {li["leads"]} leads</h2>
-<table class="leads"><tr><th>Name</th><th>Title</th><th>Company</th><th>Date</th><th>Campaign</th></tr>{lirows}</table>
+<table class="leads"><tr><th style="width:6%">Date</th><th>Name</th><th>Title</th><th>Company</th><th>Email</th><th>Campaign</th></tr>{lirows}</table>
 <h2><i style="background:#2a9d8f"></i>Cold email · {cold} positive replies</h2>
-<table class="leads"><tr><th style="width:15%">Name</th><th style="width:19%">Title</th><th style="width:17%">Company</th><th style="width:7%">Rep</th><th>What they said</th></tr>{coldrows}</table>
+<table class="leads"><tr><th style="width:6%">Date</th><th style="width:12%">Name</th><th style="width:15%">Title</th><th style="width:12%">Company</th><th style="width:17%">Email</th><th style="width:7%">Rep</th><th>What they said</th></tr>{coldrows}</table>
 </body></html>'''
 open(sys.argv[2],'w').write(H_)

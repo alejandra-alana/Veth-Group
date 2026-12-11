@@ -15,7 +15,7 @@ Page 2 on lists the week's leads.
 - `cold_trend`: last 4 weeks as [label, positive replies], from each weekly tab's Per-Rep Summary
 - `prior_cold`: last week's cold email positive replies
 - `reps`: one object per rep (Rob, Brian, Cameron): name, short, interested, maybe, emailed, best, delivered, replies, rate
-- `cold_leads`: [date, name, company, title, rep short name, level, reply]
+- `cold_leads`: [date, name, company, title, rep short name, level, reply, email]
 - `li_leads`: [date, first, last, title, company, email, linkedin url, campaign]
 - `li_periods`: objects `this`, `prior`, `w1`, `w2` (the two weeks before prior), `mtd`, `l30`,
   each {spend, sends, opens, clicks, leads, open_rate, cpl}; from Windsor `linkedin` daily rows
