@@ -1,0 +1,68 @@
+Build Intero's weekly report for the 7 days ending on the day this runs (e.g. a Dec 18 run covers "Dec 11 - Dec 18"). It has three parts: the Google Sheet tab (numbers only), the PDF (full detail with every lead), and the client email with the sheet link and the PDF attached.
+
+Sources:
+• Cold email: live Woodpecker data (WOODPECKER_KEY_INTERO).
+• LinkedIn InMail: the Windsor.ai connector, connector "linkedin", account 510501804 "Intero Digital", campaign "DM #1" (include any new Intero campaigns).
+• Sheet: https://docs.google.com/spreadsheets/d/14qWAAqfM09BBKxkR7zATdrZbz41VRjIXaBNH958_E-A/edit
+• PDF builder: reports/intero in the Veth-Group repo (build.py, render.js, README.md documents data.json). If reports/intero isn't on the checked-out branch, run: git fetch origin claude/peaceful-curie-o4j5fe && git checkout FETCH_HEAD -- reports/intero
+
+COLD EMAIL DATA RULES
+• Use each prospect's "last replied" date, not the updated date. The window runs from the previous report's actual pull time to this pull. Check against the prior week's data so late-Friday replies are neither lost nor counted twice.
+• Get the replies of Interested and Maybe Later prospects (rest/v2/prospects/{id}/responses) and read them. Never change Woodpecker tags.
+• Remove auto-replies, support acknowledgments, signatures, disclaimers and quoted email chains. Keep the substantive reply.
+• Attribute each prospect to the rep of their campaign. Reps in the order Rob, Brian, Cameron.
+• New prospects emailed = first-step sends only. Calculate it as the change from the newest "Intero campaign snapshot YYYY-MM-DD HHMMZ.json" in Drive, including stopped and completed campaigns. New campaigns start from zero. If the baseline is missing, flag it instead of guessing.
+• Best message per rep: the individual email step with the highest reply rate (replies ÷ delivered) among running campaigns with at least 1,000 delivered, with subject and step number. This goes in the PDF only.
+• Flag possible competitor agencies, poor-fit companies, suspicious replies (e.g. phishing) and name/company mismatches for me separately. Don't silently drop real replies.
+
+LINKEDIN DATA RULES (Windsor)
+• Daily rows: date, campaign, spend, sends, opens, clicks, oneclickleads. Leads = oneclickleads. Open rate = opens ÷ sends. Cost per lead = spend ÷ leads ("-" when 0 leads). Responses = clicks.
+• Periods: this week (the 7 days ending today, e.g. Dec 12 - Dec 18), prior week, the two weeks before that (for the PDF trend), month to date, last 30 days.
+• Leads: form fields submitted_at, form_campaign_name, answers (first name, last name, title, company, email, LinkedIn URL). The form pull ignores the date filter, so filter by submitted_at yourself. The lead count must match oneclickleads for the week; if it doesn't, flag it.
+• Budget: $1,500 per calendar month (Jana: $500 every 10 days, $1,500 max). Spent to date = month-to-date spend.
+• Meetings booked go through Intero's HubSpot link and are not in LinkedIn data. Don't report a meeting count.
+• If Windsor isn't available or returns an error (e.g. the trial/30-day limit), don't make up LinkedIn numbers: hold the email and tell me why.
+
+SHEET (numbers only, no lead lists)
+Duplicate the latest weekly tab, name the new one "Week [Mon D] - [Mon D]" and put it first. If that week's tab already exists, update it instead of making a second copy. Keep exactly this layout (same as "Week Dec 4 - Dec 11"):
+• Row 1: "Intero weekly lead report: [Day Mon D] – [Day Mon D], YYYY", bold, size 12. Row 2 blank.
+• Rows 3-5, label in A, number in B: "Total positive replies and leads this week" (bold, = B4+B5), "LinkedIn InMail ads (leads)", "Cold email (positive replies)".
+• Row 7 header: LinkedIn ads | Spend | Leads | Cost per lead | Sends | Opens | Open rate | Responses (button clicks). Rows 8-11: This week (Mon D - Mon D), Prior week (...), [Month] to date (...), Last 30 days (...). Cost per lead and open rate as formulas.
+• Row 13 header: LinkedIn budget | Monthly budget | Spent to date | Remaining. Row 14: [Month YYYY] | 1500 | month-to-date spend | formula.
+• Row 16 header: Cold email rep (this week) | New prospects emailed | Interested | Maybe later | Positive replies. Rows 17-19 Rob, Brian, Cameron (positive = interested + maybe). Row 20: Total with SUM formulas, bold.
+• Formatting: header rows 7, 13 and 16 bold with a light green background (#D9EAD3) across their columns only. No alternating colors / banding anywhere. Money $#,##0.00, whole numbers #,##0, rates 0.0%. Nothing below row 20, no notes or takeaways.
+
+PDF
+Fill data.json as README.md describes (cold_trend from the last 4 weekly reports, reps, cold_leads with email, li_leads, li_periods, budget fields, li_notes). li_notes: 1-2 short, factual, client-facing notes; never mention internal lead-quality concerns or promise targeting changes. Build and render it to Intero_weekly_lead_report_[Mon_D].pdf. Check it renders (usually 3 pages), every lead appears once with name, title, company, email and reply, and every figure matches the sheet.
+
+SNAPSHOT
+Save a new timestamped snapshot JSON (same format as the previous ones) to the same Drive location and give me its link.
+
+QUALITY CHECK
+Read the finished sheet back and compare every value with the calculations and the PDF. Confirm totals, dates, deduplication, tab order, the green headers and no banding.
+
+CLIENT EMAIL: SEND IT DIRECTLY
+• Send a NEW email from alejandra@vethgroup.com through Superhuman. Don't reply in an existing thread.
+• Subject: "This week's report! ([Mon D] - [Mon D])", same dates as the tab.
+• To, exactly these five: Jana.Boone@interodigital.com, anton.wurr@interodigital.com, AliAman.Shakir@interodigital.com, Deborah.Mcmurray@interodigital.com, alejandra.lledias@vethgroup.com
+• Bcc: vethgroup@pipedrivemail.com
+• Don't include Miles, Jesús, Camilo or alejandra@vethgroup.com.
+• Attach the PDF (upload_attachment, then get_draft to confirm it's attached).
+• Body: keep it minimal, written as Alejandra. Use only:
+  "Hi team,
+   Here's this week's report ([Mon D] – [Mon D]). The numbers are in a new tab at the front of the same sheet: [Week Mon D - Mon D] (link to the new tab by its gid), and the attached PDF has all of this week's leads.
+   Quick snapshot:
+   • [N] positive replies this week: [N] Interested and [N] Maybe Later (Rob [N], Brian [N], Cameron [N])
+   • [N] new prospects emailed (Rob [N], Brian [N], Cameron [N])
+   • LinkedIn InMail: [N] leads from [N] InMails sent ([N]% open rate), $[X] spent this week, $[Y] left of the $1,500 [Month] budget
+   Have a great weekend,
+   Alejandra"
+  No other comments, observations, trends or commentary. Don't explain the format again. Never mention internal lead-quality concerns.
+• Before sending: save it as a draft and read it back. Check that To and Bcc match exactly (Superhuman can add the sender to To; remove her), the subject, the link points to the new tab's gid, the PDF is attached, and every figure matches the sheet and the PDF.
+• Send only if every quality check passed and no email with this subject is already in Sent. Send exactly one email.
+• If anything fails, or sending isn't possible in this run (including Windsor or the PDF), DON'T send. Leave the draft and notify me with the reason.
+
+HANDOFF (push notification)
+Tab link, headline totals (cold and LinkedIn), actual data cutoff in ET, material caveats, snapshot link, lead-quality flags, and whether the email was SENT (with the time) or HELD (with the reason).
+
+NEVER change campaigns, targeting, LinkedIn ads or Woodpecker tags, share documents externally, or send any email other than this one.
